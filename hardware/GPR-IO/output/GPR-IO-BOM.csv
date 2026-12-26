@@ -1,0 +1,24 @@
+Category,Qty,References,Value,Spec,Manufacturer,MPN,Footprint,Note,Unit $ (est),Ext $ (est)
+Processing and memory,1,U101,ESP32-S3-WROOM-1-N16R8,,Espressif,ESP32-S3-WROOM-1-N16R8,ESP32-S3-WROOM-1,,6.60,6.60
+Interface and protection,1,D101,150141M173100,,Wuerth Elektronik,150141M173100,LED_RGB_Wuerth-PLCC4_3.2x2.8mm_150141M173100,"RGB, common anode, Vf 2.0/3.2/3.2 V",1.20,1.20
+Interface and protection,3,U102 U103 U104,SN74LVC1G07DBVR,,Texas Instruments,SN74LVC1G07DBVR,SOT-23-5,"open drain, 5 V tolerant: sinks the LED from +5V_AUX",0.35,1.05
+Interface and protection,1,Q101,2N7002,,Nexperia,"2N7002K,215",SOT-23,,0.15,0.15
+Interface and protection,1,D102,BAT54WS,,Nexperia,"BAT54WS,115",D_SOD-323,,0.15,0.15
+Connectors,1,J101,IO_PANEL,,Samtec,FTSH-120-01-L-DV-K,PinHeader_2x20_P1.27mm_Vertical_SMD,same keyed header as J701; joined by an FFSD-20-D ribbon assembly,5.20,5.20
+Connectors,1,J102,ESP_PROG,,Harwin/generic,1x06 2.54 mm header (DNP in production),PinHeader_1x06_P2.54mm_Vertical,Factory flashing (esptool),0.20,0.20
+Electromechanical,1,BZ101,CMT-8504-100-SMT,,CUI Devices,CMT-8504-100-SMT,MagneticBuzzer_CUI_CMT-8504-100-SMT,,1.50,1.50
+Electromechanical,1,SW101,BOOT,,E-Switch,TL3342F160QG,SW_SPST_TL3342,,0.40,0.40
+Electromechanical,1,SW104,MARK,,E-Switch,TL3342F160QG,SW_SPST_TL3342,,0.40,0.40
+Electromechanical,1,SW102,POWER,,E-Switch,TL3342F160QG,SW_SPST_TL3342,,0.40,0.40
+Electromechanical,1,SW103,SCAN,,E-Switch,TL3342F160QG,SW_SPST_TL3342,,0.40,0.40
+Passives,2,C103 C106,1u,0805 X7R 10 V,Murata/Samsung/TDK,,C_0805_2012Metric,,0.12,0.24
+Passives,1,C101,22u,1206 X5R/X7R 10 V,Murata/Samsung/TDK,,C_1206_3216Metric,,0.12,0.12
+Passives,3,C102 C105 C107,100n,0402 X7R 16 V,Murata/Samsung/TDK,,C_0402_1005Metric,,0.03,0.09
+Passives,4,R101 R102 R103 R104,33,0402 0.1% thin film,,,R_0402_1005Metric,series termination for the panel ribbon,0.02,0.08
+Passives,2,R105 R106,10k,0805 1%,Yageo,RC0805FR-0710KL,R_0805_2012Metric,,0.02,0.04
+Passives,1,C104,10n,0402 X7R 16 V,Murata/Samsung/TDK,,C_0402_1005Metric,,0.03,0.03
+Passives,1,R110,100,0805 1%,Yageo,RC0805FR-07100RL,R_0805_2012Metric,,0.02,0.02
+Passives,1,R111,100k,0805 1%,Yageo,RC0805FR-07100KL,R_0805_2012Metric,,0.02,0.02
+Passives,1,R108,1k,0805 1%,Yageo,RC0805FR-071KL,R_0805_2012Metric,,0.02,0.02
+Passives,1,R107,560,0805 1%,Yageo,RC0805FR-07560RL,R_0805_2012Metric,,0.02,0.02
+Passives,1,R109,680,0805 1%,Yageo,RC0805FR-07680RL,R_0805_2012Metric,,0.02,0.02

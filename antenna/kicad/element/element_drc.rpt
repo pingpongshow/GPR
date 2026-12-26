@@ -1,0 +1,47 @@
+** Drc report for element.kicad_pcb **
+** Created on 2026-09-20T07:25:54 **
+** Report includes: Errors, Warnings **
+
+** Found 10 DRC violations **
+[missing_courtyard]: Footprint has no courtyard defined
+    Local override; warning
+    @(100.0000 mm, 16.0000 mm): Footprint H1
+[missing_courtyard]: Footprint has no courtyard defined
+    Local override; warning
+    @(180.0000 mm, 16.0000 mm): Footprint H2
+[missing_courtyard]: Footprint has no courtyard defined
+    Local override; warning
+    @(100.0000 mm, 144.0000 mm): Footprint H3
+[missing_courtyard]: Footprint has no courtyard defined
+    Local override; warning
+    @(180.0000 mm, 144.0000 mm): Footprint H4
+[lib_footprint_mismatch]: Footprint 'L_0603_1608Metric' does not match copy in library 'Inductor_SMD'
+    Local override; warning
+    @(138.7300 mm, 64.0000 mm): Footprint L1
+[lib_footprint_mismatch]: Footprint 'L_0603_1608Metric' does not match copy in library 'Inductor_SMD'
+    Local override; warning
+    @(141.2700 mm, 64.0000 mm): Footprint L2
+[lib_footprint_issues]: Footprint 'MountingHole_3.2mm' not found in library 'MountingHole'
+    Local override; warning
+    @(100.0000 mm, 16.0000 mm): Footprint H1
+[lib_footprint_issues]: Footprint 'MountingHole_3.2mm' not found in library 'MountingHole'
+    Local override; warning
+    @(180.0000 mm, 16.0000 mm): Footprint H2
+[lib_footprint_issues]: Footprint 'MountingHole_3.2mm' not found in library 'MountingHole'
+    Local override; warning
+    @(100.0000 mm, 144.0000 mm): Footprint H3
+[lib_footprint_issues]: Footprint 'MountingHole_3.2mm' not found in library 'MountingHole'
+    Local override; warning
+    @(180.0000 mm, 144.0000 mm): Footprint H4
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

@@ -1,0 +1,33 @@
+** Drc report for idboard.kicad_pcb **
+** Created on 2026-09-20T07:25:56 **
+** Report includes: Errors, Warnings **
+
+** Found 5 DRC violations **
+[missing_courtyard]: Footprint has no courtyard defined
+    Local override; warning
+    @(4.0000 mm, 4.0000 mm): Footprint H1
+[missing_courtyard]: Footprint has no courtyard defined
+    Local override; warning
+    @(36.0000 mm, 20.0000 mm): Footprint H2
+[lib_footprint_issues]: Footprint 'MountingHole_3.2mm' not found in library 'MountingHole'
+    Local override; warning
+    @(4.0000 mm, 4.0000 mm): Footprint H1
+[lib_footprint_issues]: Footprint 'MountingHole_3.2mm' not found in library 'MountingHole'
+    Local override; warning
+    @(36.0000 mm, 20.0000 mm): Footprint H2
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(12.0000 mm, 10.0000 mm): Reference field of U1
+    @(9.9400 mm, 9.4400 mm): Segment of U1 on F.Silkscreen
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

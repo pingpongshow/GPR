@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "gpr_antenna")(type "KiCad")(uri "${KIPRJMOD}/../gpr_antenna.pretty")(options "")(descr "GPR-1 antenna pod footprints"))
+)

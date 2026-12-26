@@ -1,0 +1,1976 @@
+** Drc report for GPR-RTK.kicad_pcb **
+** Created on 2026-09-20T10:31:14 **
+** Report includes: Errors, Warnings **
+
+** Found 497 DRC violations **
+[annular_width]: Annular width (rule 'min annular ring' min annular width 0.1490 mm; actual 0.1000 mm)
+    Rule: min annular ring; error
+    @(122.3963 mm, 100.5631 mm): Via [+3V3_GNSS] on F.Cu - B.Cu
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(137.9688 mm, 82.8706 mm): Track [/GNSS_RTK] on F.Cu, length 0.5701 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(144.2068 mm, 103.4668 mm): Track [/GNSS_RTK] on F.Cu, length 0.8531 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(144.2068 mm, 99.2084 mm): Track [/GNSS_RTK] on In1.Cu, length 5.1411 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(137.9688 mm, 82.8706 mm): Via [/GNSS_RTK] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(137.9688 mm, 82.8706 mm): Via [/GNSS_RTK] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(129.7332 mm, 91.1062 mm): Track [/GNSS_RTK] on In2.Cu, length 16.8557 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(137.9688 mm, 82.8706 mm): Via [/GNSS_RTK] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on B.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(137.9688 mm, 82.8706 mm): Via [/GNSS_RTK] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on B.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(111.4800 mm, 90.6800 mm): Track [/GNSS_RTK] on F.Cu, length 1.0517 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(147.8421 mm, 91.2699 mm): Track [/GNSS_RTK] on In1.Cu, length 11.8784 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(112.5317 mm, 90.7604 mm): Track [/GNSS_RTK] on F.Cu, length 0.0804 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(140.7900 mm, 83.6200 mm): Track [/GNSS_RTK] on F.Cu, length 1.5017 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(144.2068 mm, 99.2084 mm): Via [/GNSS_RTK] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(144.2068 mm, 99.2084 mm): Via [/GNSS_RTK] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(135.1069 mm, 99.3172 mm): Track [/GNSS_RXD] on F.Cu, length 2.3156 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(112.8775 mm, 91.1062 mm): Via [/GNSS_RTK] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(137.9688 mm, 82.8706 mm): Via [/GNSS_RTK] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(121.6758 mm, 101.4076 mm): Track [Net-(U102-VCC_RF)] on F.Cu, length 1.0499 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(137.9688 mm, 82.8706 mm): Via [/GNSS_RTK] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(112.8775 mm, 91.1062 mm): Via [/GNSS_RTK] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(137.9688 mm, 82.8706 mm): Via [/GNSS_RTK] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(112.8775 mm, 91.1062 mm): Via [/GNSS_RTK] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on B.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(137.9688 mm, 82.8706 mm): Via [/GNSS_RTK] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(112.8775 mm, 91.1062 mm): Via [/GNSS_RTK] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on B.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(112.8775 mm, 91.1062 mm): Track [/GNSS_RTK] on F.Cu, length 0.4890 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(117.7563 mm, 106.0503 mm): Track [Net-(D102-A1)] on In2.Cu, length 3.8924 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(112.8775 mm, 91.1062 mm): Via [/GNSS_RTK] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(138.5389 mm, 82.8706 mm): Track [/GNSS_RTK] on F.Cu, length 1.0598 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(112.8775 mm, 91.1062 mm): Via [/GNSS_RTK] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(112.8775 mm, 91.1062 mm): Via [/GNSS_RTK] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(112.8775 mm, 91.1062 mm): Via [/GNSS_RTK] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(118.7400 mm, 103.9572 mm): Track [Net-(C107-Pad1)] on F.Cu, length 2.0478 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(140.8563 mm, 95.5149 mm): Track [+3V8_RF] on In1.Cu, length 1.5055 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(115.6280 mm, 104.0510 mm): Track [Net-(C107-Pad1)] on F.Cu, length 0.8960 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(137.5885 mm, 98.7827 mm): Track [+3V8_RF] on In1.Cu, length 4.6214 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(147.8421 mm, 95.5731 mm): Track [/GNSS_RTK] on In1.Cu, length 4.3032 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(144.2068 mm, 99.2084 mm): Track [/GNSS_RTK] on F.Cu, length 4.2584 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(144.2068 mm, 99.2084 mm): Via [/GNSS_RTK] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on B.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(144.2068 mm, 99.2084 mm): Via [/GNSS_RTK] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on B.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(116.2616 mm, 103.4174 mm): Track [Net-(C107-Pad1)] on F.Cu, length 1.9386 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(115.8994 mm, 100.5506 mm): Track [Net-(U102-RF_IN)] on F.Cu, length 5.2176 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(144.2068 mm, 99.2084 mm): Via [/GNSS_RTK] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(144.2068 mm, 99.2084 mm): Via [/GNSS_RTK] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(137.5885 mm, 98.7827 mm): Via [+3V8_RF] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0423 mm)
+    Rule: min copper clearance; error
+    @(118.2002 mm, 103.4174 mm): Track [Net-(C107-Pad1)] on F.Cu, length 0.7634 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(137.5885 mm, 98.7827 mm): Via [+3V8_RF] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(140.8563 mm, 94.0094 mm): Via [+3V8_RF] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(140.8563 mm, 94.0094 mm): Via [+3V8_RF] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(144.2068 mm, 99.2084 mm): Via [/GNSS_RTK] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(144.2068 mm, 99.2084 mm): Via [/GNSS_RTK] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(137.5885 mm, 98.7827 mm): Via [+3V8_RF] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on B.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(137.5885 mm, 98.7827 mm): Via [+3V8_RF] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on B.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(137.9527 mm, 99.8000 mm): Track [+3V8_RF] on F.Cu, length 0.1492 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(141.5979 mm, 94.0094 mm): Track [+3V8_RF] on F.Cu, length 1.9663 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(137.4165 mm, 102.0814 mm): Track [+3V8_RF] on F.Cu, length 0.7659 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(140.8563 mm, 94.0094 mm): Via [+3V8_RF] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on B.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(140.8563 mm, 94.0094 mm): Via [+3V8_RF] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on B.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.1969 mm)
+    Rule: min copper clearance; error
+    @(137.1512 mm, 101.7000 mm): Track [+3V8_RF] on F.Cu, length 0.1161 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(137.5885 mm, 98.7827 mm): Via [+3V8_RF] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(137.5885 mm, 98.7827 mm): Via [+3V8_RF] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(137.5885 mm, 98.7827 mm): Via [+3V8_RF] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(137.5885 mm, 98.7827 mm): Via [+3V8_RF] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(138.2544 mm, 100.2269 mm): Track [+3V8_RF] on F.Cu, length 0.2777 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(138.2544 mm, 99.9492 mm): Track [+3V8_RF] on F.Cu, length 0.3017 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(138.3832 mm, 101.3190 mm): Track [+3V8_RF] on F.Cu, length 0.4389 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(140.8563 mm, 94.0094 mm): Via [+3V8_RF] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(140.8563 mm, 94.0094 mm): Via [+3V8_RF] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0240 mm)
+    Rule: min copper clearance; error
+    @(136.9900 mm, 104.4700 mm): Track [+3V8_RF] on F.Cu, length 0.6032 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(138.2544 mm, 100.2565 mm): Track [+3V8_RF] on F.Cu, length 0.0296 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(137.9581 mm, 101.5398 mm): Track [+3V8_RF] on F.Cu, length 0.2043 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(140.8563 mm, 94.0094 mm): Track [+3V8_RF] on F.Cu, length 0.7416 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(137.5885 mm, 98.7827 mm): Track [+3V8_RF] on F.Cu, length 1.0173 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(140.8563 mm, 94.0094 mm): Via [+3V8_RF] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(140.8563 mm, 94.0094 mm): Via [+3V8_RF] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(137.4165 mm, 104.0435 mm): Track [+3V8_RF] on F.Cu, length 1.9621 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(137.9527 mm, 99.8000 mm): Track [+3V8_RF] on F.Cu, length 0.3642 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(137.2787 mm, 87.4300 mm): Track [/GNSS_PPS] on F.Cu, length 0.0001 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(138.6306 mm, 100.6327 mm): Track [+3V8_RF] on F.Cu, length 0.5320 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(138.3832 mm, 100.8801 mm): Track [+3V8_RF] on F.Cu, length 0.3499 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(144.6900 mm, 92.5100 mm): Track [+3V8_RF] on F.Cu, length 1.7017 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(137.1512 mm, 101.8161 mm): Track [+3V8_RF] on F.Cu, length 0.3752 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(135.8788 mm, 86.5798 mm): Track [/GNSS_PPS] on F.Cu, length 3.0723 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(136.5565 mm, 87.7001 mm): Via [/GNSS_EXTINT] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(136.5565 mm, 87.7001 mm): Via [/GNSS_EXTINT] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(142.9883 mm, 92.6190 mm): Track [+3V8_RF] on F.Cu, length 0.1090 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(136.4286 mm, 86.5798 mm): Track [/GNSS_PPS] on F.Cu, length 0.5498 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(138.0877 mm, 86.4945 mm): Track [/GNSS_EXTINT] on In1.Cu, length 0.3256 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(138.0877 mm, 86.4945 mm): Via [/GNSS_EXTINT] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(138.0877 mm, 86.4945 mm): Via [/GNSS_EXTINT] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(138.1624 mm, 101.5398 mm): Track [+3V8_RF] on F.Cu, length 0.3123 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(136.5565 mm, 87.7001 mm): Via [/GNSS_EXTINT] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on B.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(136.5565 mm, 87.7001 mm): Via [/GNSS_EXTINT] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on B.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(135.7421 mm, 88.0802 mm): Track [/GNSS_EXTINT] on F.Cu, length 2.9356 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(137.7621 mm, 86.4945 mm): Track [/GNSS_EXTINT] on In1.Cu, length 1.7050 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(131.3800 mm, 86.2800 mm): Track [/GNSS_PPS] on F.Cu, length 1.1267 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(132.8065 mm, 86.5798 mm): Track [/GNSS_PPS] on F.Cu, length 0.4240 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(138.0877 mm, 86.4945 mm): Via [/GNSS_EXTINT] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on B.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(138.0877 mm, 86.4945 mm): Via [/GNSS_EXTINT] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on B.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(137.2787 mm, 87.4299 mm): Track [/GNSS_PPS] on F.Cu, length 1.2022 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(136.5565 mm, 87.7001 mm): Via [/GNSS_EXTINT] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(136.5565 mm, 87.7001 mm): Via [/GNSS_EXTINT] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(136.5565 mm, 87.7001 mm): Via [/GNSS_EXTINT] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(136.5565 mm, 87.7001 mm): Via [/GNSS_EXTINT] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(132.8065 mm, 88.0802 mm): Track [/GNSS_EXTINT] on F.Cu, length 0.5654 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(138.0877 mm, 86.4945 mm): Via [/GNSS_EXTINT] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(138.0877 mm, 86.4945 mm): Track [/GNSS_EXTINT] on F.Cu, length 0.8661 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(138.0877 mm, 86.4945 mm): Via [/GNSS_EXTINT] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(138.9538 mm, 86.4945 mm): Track [/GNSS_EXTINT] on F.Cu, length 0.4731 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(140.7900 mm, 87.4300 mm): Track [/GNSS_PPS] on F.Cu, length 3.5113 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(138.0877 mm, 86.4945 mm): Via [/GNSS_EXTINT] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(138.0877 mm, 86.4945 mm): Via [/GNSS_EXTINT] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(136.1222 mm, 87.7001 mm): Track [/GNSS_EXTINT] on F.Cu, length 0.4343 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(131.3800 mm, 88.4800 mm): Track [/GNSS_EXTINT] on F.Cu, length 1.0267 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(135.7421 mm, 88.0802 mm): Track [/GNSS_EXTINT] on F.Cu, length 0.5375 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(134.6359 mm, 89.0438 mm): Track [Net-(U102-~{SAFEBOOT})] on F.Cu, length 1.5785 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(135.2437 mm, 89.3741 mm): Track [/GNSS_RST_N] on In1.Cu, length 0.4005 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(135.2437 mm, 88.0711 mm): Track [/GNSS_RST_N] on In1.Cu, length 1.3030 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(134.6359 mm, 89.0438 mm): Track [Net-(U102-~{SAFEBOOT})] on F.Cu, length 0.0378 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(134.0096 mm, 89.5938 mm): Via [/GNSS_RST_N] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(134.0096 mm, 89.5938 mm): Via [/GNSS_RST_N] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(134.0731 mm, 89.6573 mm): Track [/GNSS_RST_N] on In1.Cu, length 0.0898 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(131.3800 mm, 89.5800 mm): Track [Net-(U102-~{SAFEBOOT})] on F.Cu, length 1.0267 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(140.7900 mm, 86.1600 mm): Track [/GNSS_EXTINT] on F.Cu, length 1.5017 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(134.9605 mm, 89.6573 mm): Track [/GNSS_RST_N] on In1.Cu, length 0.8874 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(138.2114 mm, 85.5413 mm): Via [/GNSS_RST_N] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(134.6092 mm, 89.0171 mm): Track [Net-(U102-~{SAFEBOOT})] on F.Cu, length 1.6396 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(138.2114 mm, 85.5413 mm): Via [/GNSS_RST_N] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(137.7735 mm, 85.5413 mm): Track [/GNSS_RST_N] on In1.Cu, length 3.5777 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(132.9696 mm, 89.0171 mm): Track [Net-(U102-~{SAFEBOOT})] on F.Cu, length 0.7961 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(138.2114 mm, 85.5413 mm): Track [/GNSS_RST_N] on In1.Cu, length 0.4379 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(138.2114 mm, 85.5413 mm): Via [/GNSS_RST_N] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on B.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(138.2114 mm, 85.5413 mm): Via [/GNSS_RST_N] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on B.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(134.0096 mm, 89.5938 mm): Via [/GNSS_RST_N] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on B.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(134.0096 mm, 89.5938 mm): Via [/GNSS_RST_N] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on B.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(133.6450 mm, 89.9584 mm): Track [/GNSS_RST_N] on F.Cu, length 0.3218 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(134.0096 mm, 89.5938 mm): Via [/GNSS_RST_N] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(134.0096 mm, 89.5938 mm): Via [/GNSS_RST_N] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(135.2721 mm, 99.3172 mm): Track [/GNSS_RXD] on In1.Cu, length 5.8563 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(134.0096 mm, 89.5938 mm): Track [/GNSS_RST_N] on F.Cu, length 0.5156 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(134.0096 mm, 89.5938 mm): Via [/GNSS_RST_N] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(134.0096 mm, 89.5938 mm): Via [/GNSS_RST_N] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(133.6450 mm, 90.2802 mm): Track [/GNSS_RST_N] on F.Cu, length 0.8385 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(140.7900 mm, 84.8900 mm): Track [/GNSS_RST_N] on F.Cu, length 1.4767 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(138.2114 mm, 85.5413 mm): Via [/GNSS_RST_N] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(138.2114 mm, 85.5413 mm): Via [/GNSS_RST_N] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(137.9492 mm, 90.7838 mm): Via [/GNSS_RXD] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(135.2721 mm, 93.4609 mm): Track [/GNSS_RXD] on In1.Cu, length 3.7860 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(137.9492 mm, 90.7838 mm): Via [/GNSS_RXD] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(135.2721 mm, 99.3172 mm): Via [/GNSS_RXD] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(135.2721 mm, 99.3172 mm): Via [/GNSS_RXD] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(135.2721 mm, 99.3172 mm): Via [/GNSS_RXD] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on B.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(135.2721 mm, 99.3172 mm): Via [/GNSS_RXD] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on B.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(135.2721 mm, 99.3172 mm): Track [/GNSS_RXD] on F.Cu, length 0.1652 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(135.2721 mm, 99.3172 mm): Via [/GNSS_RXD] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(137.9492 mm, 90.7838 mm): Track [/GNSS_RXD] on F.Cu, length 0.8829 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(135.2721 mm, 99.3172 mm): Via [/GNSS_RXD] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(132.8065 mm, 90.2802 mm): Track [/GNSS_RST_N] on F.Cu, length 0.5654 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(138.2114 mm, 85.5413 mm): Via [/GNSS_RST_N] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(138.2114 mm, 85.5413 mm): Via [/GNSS_RST_N] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(138.2114 mm, 85.4898 mm): Track [/GNSS_RST_N] on F.Cu, length 0.5021 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(133.4695 mm, 97.6798 mm): Track [/GNSS_RXD] on F.Cu, length 0.6630 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(131.3800 mm, 97.2800 mm): Track [/GNSS_RXD] on F.Cu, length 1.0267 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(131.3800 mm, 90.6800 mm): Track [/GNSS_RST_N] on F.Cu, length 1.0267 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(138.7135 mm, 85.4898 mm): Track [/GNSS_RST_N] on F.Cu, length 0.8482 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(135.2721 mm, 99.3172 mm): Via [/GNSS_RXD] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(135.2721 mm, 99.3172 mm): Via [/GNSS_RXD] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(138.2114 mm, 85.5413 mm): Track [/GNSS_RST_N] on F.Cu, length 0.0515 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(137.9492 mm, 90.7838 mm): Via [/GNSS_RXD] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on B.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(137.9492 mm, 90.7838 mm): Via [/GNSS_RXD] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on B.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(137.9492 mm, 90.7838 mm): Via [/GNSS_RXD] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(137.9492 mm, 90.7838 mm): Via [/GNSS_RXD] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(134.6561 mm, 101.9367 mm): Track [/GNSS_TXD] on In1.Cu, length 0.6036 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(135.0829 mm, 101.0312 mm): Track [/GNSS_TXD] on F.Cu, length 1.3323 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(137.9492 mm, 90.7838 mm): Via [/GNSS_RXD] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(137.9492 mm, 90.7838 mm): Via [/GNSS_RXD] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(136.0415 mm, 91.8135 mm): Track [/GNSS_TXD] on In1.Cu, length 1.9593 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(132.8065 mm, 97.6798 mm): Track [/GNSS_RXD] on F.Cu, length 0.5654 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(136.0415 mm, 91.8135 mm): Track [/GNSS_TXD] on F.Cu, length 0.0967 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(135.0829 mm, 102.3635 mm): Via [/GNSS_TXD] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(135.0829 mm, 102.3635 mm): Via [/GNSS_TXD] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(138.8321 mm, 90.7838 mm): Track [/GNSS_RXD] on F.Cu, length 0.6452 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(140.7900 mm, 91.2400 mm): Track [/GNSS_RXD] on F.Cu, length 1.5017 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(123.5313 mm, 102.3651 mm): Track [+3V3_AON] on In1.Cu, length 1.1375 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(141.3344 mm, 97.2516 mm): Track [+3V3_AON] on In1.Cu, length 2.0816 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(136.0415 mm, 91.8135 mm): Via [/GNSS_TXD] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(136.0415 mm, 91.8135 mm): Via [/GNSS_TXD] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(137.4982 mm, 103.1694 mm): Track [+3V3_AON] on In1.Cu, length 5.4252 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(135.0829 mm, 102.3635 mm): Via [/GNSS_TXD] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on B.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(135.0829 mm, 102.3635 mm): Via [/GNSS_TXD] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on B.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(134.6561 mm, 93.1989 mm): Track [/GNSS_TXD] on In1.Cu, length 8.7378 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(147.0450 mm, 91.5410 mm): Track [+3V3_AON] on In1.Cu, length 8.0760 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(123.5313 mm, 102.3651 mm): Via [+3V3_AON] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(147.0450 mm, 91.5410 mm): Via [+3V3_AON] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(123.5313 mm, 102.3651 mm): Via [+3V3_AON] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(147.0450 mm, 91.5410 mm): Via [+3V3_AON] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(135.0829 mm, 102.3635 mm): Via [/GNSS_TXD] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(135.0829 mm, 102.3635 mm): Via [/GNSS_TXD] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(136.0415 mm, 91.8135 mm): Via [/GNSS_TXD] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on B.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(124.3356 mm, 103.1694 mm): Track [+3V3_AON] on In1.Cu, length 13.1626 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(136.0415 mm, 91.8135 mm): Via [/GNSS_TXD] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on B.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(132.4317 mm, 98.3800 mm): Track [/GNSS_TXD] on F.Cu, length 3.7494 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(141.3344 mm, 99.3332 mm): Via [+3V3_AON] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(141.3344 mm, 99.3332 mm): Via [+3V3_AON] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(135.0829 mm, 102.3635 mm): Via [/GNSS_TXD] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(135.0829 mm, 102.3635 mm): Via [/GNSS_TXD] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(138.7135 mm, 91.9102 mm): Track [/GNSS_TXD] on F.Cu, length 0.8482 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(141.3344 mm, 99.3332 mm): Track [+3V3_AON] on F.Cu, length 0.3888 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(140.7900 mm, 92.5100 mm): Track [/GNSS_TXD] on F.Cu, length 1.4767 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(136.0415 mm, 91.8135 mm): Via [/GNSS_TXD] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(136.0415 mm, 91.8135 mm): Via [/GNSS_TXD] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(141.3344 mm, 99.3332 mm): Via [+3V3_AON] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on B.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(141.3344 mm, 99.3332 mm): Via [+3V3_AON] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on B.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(147.0450 mm, 91.5410 mm): Via [+3V3_AON] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on B.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(147.0450 mm, 91.5410 mm): Via [+3V3_AON] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on B.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(136.0415 mm, 91.8135 mm): Via [/GNSS_TXD] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(136.0415 mm, 91.8135 mm): Via [/GNSS_TXD] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(147.0450 mm, 90.3698 mm): Track [+3V3_AON] on F.Cu, length 0.3160 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(123.5313 mm, 102.3651 mm): Via [+3V3_AON] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on B.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(123.5313 mm, 102.3651 mm): Via [+3V3_AON] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on B.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(141.3344 mm, 99.3332 mm): Via [+3V3_AON] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(141.3344 mm, 99.3332 mm): Via [+3V3_AON] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(141.3344 mm, 99.3332 mm): Via [+3V3_AON] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(141.3344 mm, 99.3332 mm): Via [+3V3_AON] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(141.7232 mm, 99.3332 mm): Track [+3V3_AON] on F.Cu, length 2.2582 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(123.5313 mm, 102.3651 mm): Via [+3V3_AON] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(123.5313 mm, 102.3651 mm): Via [+3V3_AON] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(136.0415 mm, 91.9102 mm): Track [/GNSS_TXD] on F.Cu, length 2.6720 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(123.5313 mm, 102.3651 mm): Via [+3V3_AON] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(123.5313 mm, 102.3651 mm): Via [+3V3_AON] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(132.9443 mm, 94.0094 mm): Track [/GNSS_TXD2] on In2.Cu, length 23.5955 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(147.0450 mm, 91.5410 mm): Track [+3V3_AON] on F.Cu, length 1.1712 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(146.7290 mm, 90.3698 mm): Track [+3V3_AON] on F.Cu, length 0.5654 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(138.1725 mm, 88.7812 mm): Via [/GNSS_TXD2] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(138.1725 mm, 88.7812 mm): Via [/GNSS_TXD2] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(147.0450 mm, 91.5410 mm): Via [+3V3_AON] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(147.0450 mm, 91.5410 mm): Via [+3V3_AON] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(131.3800 mm, 98.3800 mm): Track [/GNSS_TXD] on F.Cu, length 1.0517 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(123.1980 mm, 102.0318 mm): Track [+3V3_AON] on F.Cu, length 0.4714 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(109.3488 mm, 94.0094 mm): Track [/GNSS_TXD2] on F.Cu, length 0.0653 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(138.1725 mm, 88.7812 mm): Via [/GNSS_TXD2] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on B.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(138.1725 mm, 88.7812 mm): Via [/GNSS_TXD2] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on B.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(147.0450 mm, 91.5410 mm): Via [+3V3_AON] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(109.3488 mm, 94.0094 mm): Via [/GNSS_TXD2] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(147.0450 mm, 91.5410 mm): Via [+3V3_AON] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(109.3488 mm, 94.0094 mm): Via [/GNSS_TXD2] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(144.6900 mm, 89.9700 mm): Track [+3V3_AON] on F.Cu, length 1.6392 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(138.1725 mm, 88.7812 mm): Via [/GNSS_TXD2] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(138.1725 mm, 88.7812 mm): Via [/GNSS_TXD2] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(138.1725 mm, 88.7812 mm): Via [/GNSS_TXD2] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(138.1725 mm, 88.7812 mm): Via [/GNSS_TXD2] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(109.3488 mm, 94.0094 mm): Via [/GNSS_TXD2] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on B.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(109.3488 mm, 94.0094 mm): Via [/GNSS_TXD2] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on B.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(123.1980 mm, 99.3980 mm): Track [+3V3_AON] on F.Cu, length 2.6338 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(138.1725 mm, 88.7812 mm): Track [/GNSS_TXD2] on In2.Cu, length 7.3938 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(110.0535 mm, 97.9802 mm): Track [/GNSS_TXD2] on F.Cu, length 0.5654 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(109.3950 mm, 97.9802 mm): Track [/GNSS_TXD2] on F.Cu, length 0.6585 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(138.1725 mm, 89.3702 mm): Track [/GNSS_TXD2] on F.Cu, length 0.5410 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(109.3488 mm, 94.0094 mm): Via [/GNSS_TXD2] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(109.3488 mm, 94.0094 mm): Via [/GNSS_TXD2] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(138.7135 mm, 89.3702 mm): Track [/GNSS_TXD2] on F.Cu, length 0.8482 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(111.4800 mm, 98.3800 mm): Track [/GNSS_TXD2] on F.Cu, length 1.0267 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(109.3950 mm, 94.0556 mm): Track [/GNSS_TXD2] on F.Cu, length 3.9246 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(138.3938 mm, 95.5279 mm): Track [/GNSS_RXD2] on In1.Cu, length 0.8467 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(110.0663 mm, 96.6035 mm): Track [/GNSS_RXD2] on In2.Cu, length 27.2519 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(137.3182 mm, 96.6035 mm): Track [/GNSS_RXD2] on In2.Cu, length 1.5211 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(138.1725 mm, 88.7812 mm): Track [/GNSS_TXD2] on F.Cu, length 0.5890 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(109.3488 mm, 94.0094 mm): Via [/GNSS_TXD2] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(109.3488 mm, 94.0094 mm): Via [/GNSS_TXD2] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(110.0663 mm, 96.6035 mm): Via [/GNSS_RXD2] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(110.0663 mm, 96.6035 mm): Via [/GNSS_RXD2] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(115.5131 mm, 85.1138 mm): Track [Net-(U102-VCC_RF)] on In1.Cu, length 3.1724 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(138.3938 mm, 95.5279 mm): Via [/GNSS_RXD2] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(138.3938 mm, 95.5279 mm): Via [/GNSS_RXD2] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(138.9925 mm, 94.9292 mm): Track [/GNSS_RXD2] on In1.Cu, length 6.2723 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(110.0663 mm, 96.6035 mm): Via [/GNSS_RXD2] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on B.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(110.0663 mm, 96.6035 mm): Via [/GNSS_RXD2] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on B.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(138.9925 mm, 88.6569 mm): Via [/GNSS_RXD2] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(110.4283 mm, 96.9655 mm): Track [/GNSS_RXD2] on F.Cu, length 0.5119 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(138.9925 mm, 88.6569 mm): Via [/GNSS_RXD2] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(138.3938 mm, 95.5279 mm): Via [/GNSS_RXD2] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on B.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(138.3938 mm, 95.5279 mm): Via [/GNSS_RXD2] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on B.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(121.6758 mm, 101.4076 mm): Track [Net-(U102-VCC_RF)] on In1.Cu, length 5.5898 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(140.7900 mm, 89.9700 mm): Track [/GNSS_TXD2] on F.Cu, length 1.4767 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(110.0663 mm, 96.6035 mm): Via [/GNSS_RXD2] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(110.0663 mm, 96.6035 mm): Via [/GNSS_RXD2] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(138.3938 mm, 95.5279 mm): Via [/GNSS_RXD2] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(138.3938 mm, 95.5279 mm): Via [/GNSS_RXD2] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(138.9925 mm, 88.6569 mm): Track [/GNSS_RXD2] on F.Cu, length 0.2527 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(115.5131 mm, 100.8347 mm): Track [Net-(U102-VCC_RF)] on In1.Cu, length 15.7209 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(116.0860 mm, 101.4076 mm): Track [Net-(U102-VCC_RF)] on In1.Cu, length 0.8102 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(110.0663 mm, 96.6035 mm): Via [/GNSS_RXD2] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(110.0663 mm, 96.6035 mm): Via [/GNSS_RXD2] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(138.3938 mm, 95.5279 mm): Via [/GNSS_RXD2] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(138.3938 mm, 95.5279 mm): Via [/GNSS_RXD2] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(121.6758 mm, 101.4076 mm): Via [Net-(U102-VCC_RF)] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(111.4800 mm, 97.2800 mm): Track [/GNSS_RXD2] on F.Cu, length 1.0517 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(121.6758 mm, 101.4076 mm): Via [Net-(U102-VCC_RF)] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(138.9925 mm, 88.6569 mm): Via [/GNSS_RXD2] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on B.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(139.2452 mm, 88.6569 mm): Track [/GNSS_RXD2] on F.Cu, length 0.0610 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(138.9925 mm, 88.6569 mm): Via [/GNSS_RXD2] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on B.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(121.6758 mm, 101.4076 mm): Via [Net-(U102-VCC_RF)] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on B.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(121.6758 mm, 101.4076 mm): Via [Net-(U102-VCC_RF)] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on B.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(121.6758 mm, 101.4076 mm): Via [Net-(U102-VCC_RF)] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(121.6758 mm, 101.4076 mm): Via [Net-(U102-VCC_RF)] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(110.4283 mm, 97.2800 mm): Track [/GNSS_RXD2] on F.Cu, length 0.3145 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(138.9925 mm, 88.6569 mm): Via [/GNSS_RXD2] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(138.9925 mm, 88.6569 mm): Via [/GNSS_RXD2] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(138.5362 mm, 105.3916 mm): Track [+3V3_GNSS] on In2.Cu, length 1.5767 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(120.9334 mm, 102.1500 mm): Track [Net-(U102-VCC_RF)] on F.Cu, length 2.1934 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(121.6758 mm, 101.4076 mm): Via [Net-(U102-VCC_RF)] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(121.6758 mm, 101.4076 mm): Via [Net-(U102-VCC_RF)] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(132.1310 mm, 100.5631 mm): Track [+3V3_GNSS] on In2.Cu, length 9.7347 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(117.7563 mm, 82.8706 mm): Via [Net-(U102-VCC_RF)] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(117.7563 mm, 82.8706 mm): Via [Net-(U102-VCC_RF)] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(117.7563 mm, 82.8706 mm): Via [Net-(U102-VCC_RF)] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on B.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(117.7563 mm, 82.8706 mm): Via [Net-(U102-VCC_RF)] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on B.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(121.6223 mm, 82.8706 mm): Track [Net-(U102-VCC_RF)] on F.Cu, length 0.5059 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(136.9595 mm, 105.3916 mm): Track [+3V3_GNSS] on In2.Cu, length 6.8285 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(138.5362 mm, 105.3916 mm): Via [+3V3_GNSS] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(140.1300 mm, 103.9200 mm): Track [+3V3_GNSS] on F.Cu, length 0.7150 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(138.5362 mm, 105.3916 mm): Via [+3V3_GNSS] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(121.9800 mm, 84.2800 mm): Track [Net-(U102-VCC_RF)] on F.Cu, length 1.0517 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(117.7563 mm, 82.8706 mm): Via [Net-(U102-VCC_RF)] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(117.7563 mm, 82.8706 mm): Via [Net-(U102-VCC_RF)] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(117.7563 mm, 82.8706 mm): Track [Net-(U102-VCC_RF)] on F.Cu, length 3.8660 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(138.5362 mm, 105.3916 mm): Via [+3V3_GNSS] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on B.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(138.5362 mm, 105.3916 mm): Via [+3V3_GNSS] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on B.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(135.3100 mm, 95.3119 mm): Track [+3V3_GNSS] on F.Cu, length 0.7818 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(122.3963 mm, 100.5631 mm): Via [+3V3_GNSS] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(122.3963 mm, 100.5631 mm): Via [+3V3_GNSS] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(138.9925 mm, 88.6569 mm): Via [/GNSS_RXD2] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(138.9925 mm, 88.6569 mm): Via [/GNSS_RXD2] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(117.7563 mm, 82.8706 mm): Via [Net-(U102-VCC_RF)] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(117.7563 mm, 82.8706 mm): Via [Net-(U102-VCC_RF)] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(138.5362 mm, 105.3916 mm): Via [+3V3_GNSS] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(138.5362 mm, 105.3916 mm): Via [+3V3_GNSS] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(140.1300 mm, 105.9025 mm): Track [+3V3_GNSS] on F.Cu, length 0.5109 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(140.7900 mm, 88.7000 mm): Track [/GNSS_RXD2] on F.Cu, length 1.5017 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(138.5362 mm, 105.3916 mm): Via [+3V3_GNSS] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(138.5362 mm, 105.3916 mm): Via [+3V3_GNSS] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(140.1300 mm, 105.3916 mm): Track [+3V3_GNSS] on F.Cu, length 1.4716 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(120.8800 mm, 99.2800 mm): Track [+3V3_GNSS] on F.Cu, length 1.2517 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(120.8800 mm, 100.5317 mm): Track [+3V3_GNSS] on F.Cu, length 1.1000 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(135.3100 mm, 95.5800 mm): Track [+3V3_GNSS] on F.Cu, length 1.7100 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(122.3963 mm, 100.5631 mm): Via [+3V3_GNSS] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on B.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(122.3963 mm, 100.5631 mm): Via [+3V3_GNSS] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on B.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(137.5921 mm, 95.6702 mm): Track [+3V3_GNSS] on F.Cu, length 0.1897 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(122.3963 mm, 100.5631 mm): Track [+3V3_GNSS] on F.Cu, length 1.4849 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(136.6810 mm, 94.7591 mm): Track [+3V3_GNSS] on F.Cu, length 1.2885 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(138.5362 mm, 105.3916 mm): Track [+3V3_GNSS] on F.Cu, length 1.5938 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(119.7800 mm, 99.2800 mm): Track [+3V3_GNSS] on F.Cu, length 1.2517 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(142.2875 mm, 108.0600 mm): Track [+3V3_GNSS] on F.Cu, length 3.0512 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(122.3963 mm, 100.5631 mm): Via [+3V3_GNSS] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(122.3963 mm, 100.5631 mm): Via [+3V3_GNSS] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(135.8628 mm, 94.7591 mm): Track [+3V3_GNSS] on F.Cu, length 0.8182 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(122.3978 mm, 106.0503 mm): Track [Net-(D102-A1)] on In2.Cu, length 4.6415 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(122.3963 mm, 100.5631 mm): Via [+3V3_GNSS] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(122.3963 mm, 100.5631 mm): Via [+3V3_GNSS] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(113.8639 mm, 106.0503 mm): Track [Net-(D102-A1)] on In2.Cu, length 2.6624 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(140.6356 mm, 103.4144 mm): Track [+3V3_GNSS] on F.Cu, length 2.4188 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(117.7563 mm, 106.0503 mm): Track [Net-(D102-A1)] on In2.Cu, length 0.4911 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(117.7563 mm, 105.5592 mm): Via [Net-(D102-A1)] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(135.3100 mm, 95.5800 mm): Track [+3V3_GNSS] on F.Cu, length 0.2681 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(117.7563 mm, 105.5592 mm): Via [Net-(D102-A1)] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(111.9813 mm, 107.9329 mm): Track [Net-(D102-A1)] on F.Cu, length 0.3234 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(120.9114 mm, 100.5631 mm): Track [+3V3_GNSS] on F.Cu, length 0.0444 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(137.5921 mm, 95.8599 mm): Track [+3V3_GNSS] on F.Cu, length 2.6133 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(122.3978 mm, 106.0503 mm): Via [Net-(D102-A1)] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(122.3978 mm, 106.0503 mm): Via [Net-(D102-A1)] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(118.4474 mm, 106.2503 mm): Track [Net-(D102-A1)] on F.Cu, length 0.3026 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(111.9813 mm, 107.9329 mm): Via [Net-(D102-A1)] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(111.9813 mm, 107.9329 mm): Via [Net-(D102-A1)] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(117.7563 mm, 105.5592 mm): Via [Net-(D102-A1)] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on B.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(118.7500 mm, 109.1700 mm): Track [Net-(D102-A1)] on F.Cu, length 2.9197 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(117.7563 mm, 105.5592 mm): Via [Net-(D102-A1)] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on B.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(117.7563 mm, 105.5592 mm): Track [Net-(D102-A1)] on F.Cu, length 0.9774 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(139.4400 mm, 97.7078 mm): Track [+3V3_GNSS] on F.Cu, length 2.0922 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(122.3978 mm, 106.0503 mm): Track [Net-(D102-A1)] on F.Cu, length 0.3636 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(116.1463 mm, 90.3584 mm): Track [Net-(U102-RF_IN)] on In1.Cu, length 14.5275 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(112.2100 mm, 107.7042 mm): Track [Net-(D102-A1)] on F.Cu, length 2.5042 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(140.6356 mm, 100.9956 mm): Track [+3V3_GNSS] on F.Cu, length 1.6908 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.1588 mm)
+    Rule: min copper clearance; error
+    @(123.4780 mm, 105.3337 mm): Track [Net-(D102-A1)] on F.Cu, length 0.1837 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(122.7614 mm, 106.0503 mm): Track [Net-(D102-A1)] on F.Cu, length 1.0134 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(144.8100 mm, 107.3625 mm): Track [Net-(D101-A)] on F.Cu, length 1.4175 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(122.3978 mm, 106.0503 mm): Via [Net-(D102-A1)] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on B.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(122.3978 mm, 106.0503 mm): Via [Net-(D102-A1)] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on B.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(126.4188 mm, 80.0859 mm): Via [Net-(U102-RF_IN)] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(126.4188 mm, 80.0859 mm): Via [Net-(U102-RF_IN)] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(126.4188 mm, 80.0859 mm): Via [Net-(U102-RF_IN)] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on B.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(126.4188 mm, 80.0859 mm): Via [Net-(U102-RF_IN)] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on B.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(117.7563 mm, 105.5592 mm): Via [Net-(D102-A1)] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(117.7563 mm, 105.5592 mm): Via [Net-(D102-A1)] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(111.9813 mm, 107.9329 mm): Via [Net-(D102-A1)] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on B.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(111.9813 mm, 107.9329 mm): Via [Net-(D102-A1)] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on B.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(111.9813 mm, 107.9329 mm): Via [Net-(D102-A1)] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(111.9813 mm, 107.9329 mm): Via [Net-(D102-A1)] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(126.4188 mm, 80.0859 mm): Track [Net-(U102-RF_IN)] on F.Cu, length 1.5008 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(122.3978 mm, 106.0503 mm): Via [Net-(D102-A1)] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(122.3978 mm, 106.0503 mm): Via [Net-(D102-A1)] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(144.1125 mm, 108.0600 mm): Track [Net-(D101-A)] on F.Cu, length 0.9864 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(116.1463 mm, 100.5506 mm): Track [Net-(U102-RF_IN)] on In1.Cu, length 10.1922 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(116.1463 mm, 100.5506 mm): Via [Net-(U102-RF_IN)] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(116.1463 mm, 100.5506 mm): Via [Net-(U102-RF_IN)] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(122.3978 mm, 106.0503 mm): Via [Net-(D102-A1)] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(122.3978 mm, 106.0503 mm): Via [Net-(D102-A1)] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(111.9813 mm, 107.9329 mm): Via [Net-(D102-A1)] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(111.9813 mm, 107.9329 mm): Via [Net-(D102-A1)] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(123.4780 mm, 105.1500 mm): Track [Net-(D102-A1)] on F.Cu, length 1.6420 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(137.9688 mm, 82.8706 mm): Track [/GNSS_RTK] on In2.Cu, length 11.6469 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(126.4188 mm, 80.0859 mm): Via [Net-(U102-RF_IN)] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(126.4188 mm, 80.0859 mm): Via [Net-(U102-RF_IN)] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(139.4428 mm, 82.8706 mm): Track [/GNSS_RTK] on In1.Cu, length 1.4740 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(117.7563 mm, 105.5592 mm): Via [Net-(D102-A1)] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(117.7563 mm, 105.5592 mm): Via [Net-(D102-A1)] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(116.1463 mm, 100.5506 mm): Via [Net-(U102-RF_IN)] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on B.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(116.1463 mm, 100.5506 mm): Via [Net-(U102-RF_IN)] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on B.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(126.4188 mm, 80.0859 mm): Via [Net-(U102-RF_IN)] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(127.4800 mm, 81.1471 mm): Track [Net-(U102-RF_IN)] on F.Cu, length 3.1329 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(126.4188 mm, 80.0859 mm): Via [Net-(U102-RF_IN)] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(116.1463 mm, 100.5506 mm): Track [Net-(U102-RF_IN)] on F.Cu, length 0.2469 mm
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on F.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(116.1463 mm, 100.5506 mm): Via [Net-(U102-RF_IN)] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(116.1463 mm, 100.5506 mm): Via [Net-(U102-RF_IN)] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In1.Cu, priority 0
+[clearance]: Clearance violation (rule 'min copper clearance' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: min copper clearance; error
+    @(116.1463 mm, 100.5506 mm): Via [Net-(U102-RF_IN)] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(116.1463 mm, 100.5506 mm): Via [Net-(U102-RF_IN)] on F.Cu - B.Cu
+    @(107.3700 mm, 75.6100 mm): Zone [GND] on In2.Cu, priority 0
+[courtyards_overlap]: Courtyards overlap (rule 'courtyard clearance' clearance 0.2000 mm; actual 0.1100 mm)
+    Rule: courtyard clearance; error
+    @(122.9930 mm, 105.1500 mm): Footprint L101
+    @(121.6825 mm, 103.8500 mm): Footprint FB101
+[courtyards_overlap]: Courtyards overlap (rule 'courtyard clearance' clearance 0.2000 mm; actual 0.1569 mm)
+    Rule: courtyard clearance; error
+    @(142.7400 mm, 88.0650 mm): Footprint J101
+    @(149.7500 mm, 81.0100 mm): Footprint H1
+[track_width]: Track width (rule 'min track width' min width 0.2000 mm; actual 0.1500 mm)
+    Rule: min track width; error
+    @(140.7900 mm, 89.9700 mm): Track [/GNSS_TXD2] on F.Cu, length 1.4767 mm
+[track_width]: Track width (rule 'min track width' min width 0.2000 mm; actual 0.1500 mm)
+    Rule: min track width; error
+    @(111.4800 mm, 98.3800 mm): Track [/GNSS_TXD2] on F.Cu, length 1.0267 mm
+[track_width]: Track width (rule 'min track width' min width 0.2000 mm; actual 0.1500 mm)
+    Rule: min track width; error
+    @(110.0535 mm, 97.9802 mm): Track [/GNSS_TXD2] on F.Cu, length 0.5654 mm
+[track_width]: Track width (rule 'min track width' min width 0.2000 mm; actual 0.1500 mm)
+    Rule: min track width; error
+    @(138.7135 mm, 89.3702 mm): Track [/GNSS_TXD2] on F.Cu, length 0.8482 mm
+[track_width]: Track width (rule 'min track width' min width 0.2000 mm; actual 0.1500 mm)
+    Rule: min track width; error
+    @(109.3950 mm, 97.9802 mm): Track [/GNSS_TXD2] on F.Cu, length 0.6585 mm
+[track_width]: Track width (rule 'min track width' min width 0.2000 mm; actual 0.1500 mm)
+    Rule: min track width; error
+    @(138.1725 mm, 89.3702 mm): Track [/GNSS_TXD2] on F.Cu, length 0.5410 mm
+[track_width]: Track width (rule 'min track width' min width 0.2000 mm; actual 0.1500 mm)
+    Rule: min track width; error
+    @(136.0415 mm, 91.9102 mm): Track [/GNSS_TXD] on F.Cu, length 2.6720 mm
+[track_width]: Track width (rule 'min track width' min width 0.2000 mm; actual 0.1500 mm)
+    Rule: min track width; error
+    @(140.7900 mm, 92.5100 mm): Track [/GNSS_TXD] on F.Cu, length 1.4767 mm
+[track_width]: Track width (rule 'min track width' min width 0.2000 mm; actual 0.1500 mm)
+    Rule: min track width; error
+    @(138.7135 mm, 91.9102 mm): Track [/GNSS_TXD] on F.Cu, length 0.8482 mm
+[track_width]: Track width (rule 'min track width' min width 0.2000 mm; actual 0.1500 mm)
+    Rule: min track width; error
+    @(132.8065 mm, 97.6798 mm): Track [/GNSS_RXD] on F.Cu, length 0.5654 mm
+[track_width]: Track width (rule 'min track width' min width 0.2000 mm; actual 0.1500 mm)
+    Rule: min track width; error
+    @(131.3800 mm, 97.2800 mm): Track [/GNSS_RXD] on F.Cu, length 1.0267 mm
+[track_width]: Track width (rule 'min track width' min width 0.2000 mm; actual 0.1500 mm)
+    Rule: min track width; error
+    @(133.4695 mm, 97.6798 mm): Track [/GNSS_RXD] on F.Cu, length 0.6630 mm
+[track_width]: Track width (rule 'min track width' min width 0.2000 mm; actual 0.1500 mm)
+    Rule: min track width; error
+    @(132.8065 mm, 90.2802 mm): Track [/GNSS_RST_N] on F.Cu, length 0.5654 mm
+[track_width]: Track width (rule 'min track width' min width 0.2000 mm; actual 0.1500 mm)
+    Rule: min track width; error
+    @(133.6450 mm, 90.2802 mm): Track [/GNSS_RST_N] on F.Cu, length 0.8385 mm
+[track_width]: Track width (rule 'min track width' min width 0.2000 mm; actual 0.1500 mm)
+    Rule: min track width; error
+    @(138.2114 mm, 85.4898 mm): Track [/GNSS_RST_N] on F.Cu, length 0.5021 mm
+[track_width]: Track width (rule 'min track width' min width 0.2000 mm; actual 0.1500 mm)
+    Rule: min track width; error
+    @(131.3800 mm, 90.6800 mm): Track [/GNSS_RST_N] on F.Cu, length 1.0267 mm
+[track_width]: Track width (rule 'min track width' min width 0.2000 mm; actual 0.1500 mm)
+    Rule: min track width; error
+    @(140.7900 mm, 84.8900 mm): Track [/GNSS_RST_N] on F.Cu, length 1.4767 mm
+[track_width]: Track width (rule 'min track width' min width 0.2000 mm; actual 0.1500 mm)
+    Rule: min track width; error
+    @(138.7135 mm, 85.4898 mm): Track [/GNSS_RST_N] on F.Cu, length 0.8482 mm
+[track_width]: Track width (rule 'min track width' min width 0.2000 mm; actual 0.1500 mm)
+    Rule: min track width; error
+    @(131.3800 mm, 89.5800 mm): Track [Net-(U102-~{SAFEBOOT})] on F.Cu, length 1.0267 mm
+[track_width]: Track width (rule 'min track width' min width 0.2000 mm; actual 0.1500 mm)
+    Rule: min track width; error
+    @(134.6359 mm, 89.0438 mm): Track [Net-(U102-~{SAFEBOOT})] on F.Cu, length 0.0378 mm
+[track_width]: Track width (rule 'min track width' min width 0.2000 mm; actual 0.1500 mm)
+    Rule: min track width; error
+    @(134.6092 mm, 89.0171 mm): Track [Net-(U102-~{SAFEBOOT})] on F.Cu, length 1.6396 mm
+[track_width]: Track width (rule 'min track width' min width 0.2000 mm; actual 0.1500 mm)
+    Rule: min track width; error
+    @(132.9696 mm, 89.0171 mm): Track [Net-(U102-~{SAFEBOOT})] on F.Cu, length 0.7961 mm
+[track_width]: Track width (rule 'min track width' min width 0.2000 mm; actual 0.1500 mm)
+    Rule: min track width; error
+    @(132.8065 mm, 88.0802 mm): Track [/GNSS_EXTINT] on F.Cu, length 0.5654 mm
+[track_width]: Track width (rule 'min track width' min width 0.2000 mm; actual 0.1500 mm)
+    Rule: min track width; error
+    @(131.3800 mm, 88.4800 mm): Track [/GNSS_EXTINT] on F.Cu, length 1.0267 mm
+[track_width]: Track width (rule 'min track width' min width 0.2000 mm; actual 0.1500 mm)
+    Rule: min track width; error
+    @(135.7421 mm, 88.0802 mm): Track [/GNSS_EXTINT] on F.Cu, length 2.9356 mm
+[track_width]: Track width (rule 'min track width' min width 0.2000 mm; actual 0.1500 mm)
+    Rule: min track width; error
+    @(132.8065 mm, 86.5798 mm): Track [/GNSS_PPS] on F.Cu, length 0.4240 mm
+[track_width]: Track width (rule 'min track width' min width 0.2000 mm; actual 0.1500 mm)
+    Rule: min track width; error
+    @(131.3800 mm, 86.2800 mm): Track [/GNSS_PPS] on F.Cu, length 1.1267 mm
+[track_width]: Track width (rule 'min track width' min width 0.2000 mm; actual 0.1500 mm)
+    Rule: min track width; error
+    @(135.8788 mm, 86.5798 mm): Track [/GNSS_PPS] on F.Cu, length 3.0723 mm
+[connection_width]: Copper connection too narrow (board setup constraints minimum connection width 0.2000 mm; actual 0.1569 mm) (F.Cu)
+    Rule: board setup constraints; warning
+    @(131.3800 mm, 86.2800 mm): Track [/GNSS_PPS] on F.Cu, length 1.1267 mm
+    @(132.8065 mm, 86.5798 mm): Track [/GNSS_PPS] on F.Cu, length 0.4240 mm
+[connection_width]: Copper connection too narrow (board setup constraints minimum connection width 0.2000 mm; actual 0.1500 mm) (F.Cu)
+    Rule: board setup constraints; warning
+    @(135.7421 mm, 88.0802 mm): Track [/GNSS_EXTINT] on F.Cu, length 2.9356 mm
+    @(135.7421 mm, 88.0802 mm): Track [/GNSS_EXTINT] on F.Cu, length 0.5375 mm
+[connection_width]: Copper connection too narrow (board setup constraints minimum connection width 0.2000 mm; actual 0.1537 mm) (F.Cu)
+    Rule: board setup constraints; warning
+    @(133.6450 mm, 89.9584 mm): Track [/GNSS_RST_N] on F.Cu, length 0.3218 mm
+    @(133.6450 mm, 90.2802 mm): Track [/GNSS_RST_N] on F.Cu, length 0.8385 mm
+[connection_width]: Copper connection too narrow (board setup constraints minimum connection width 0.2000 mm; actual 0.1684 mm) (F.Cu)
+    Rule: board setup constraints; warning
+    @(134.6359 mm, 89.0438 mm): Track [Net-(U102-~{SAFEBOOT})] on F.Cu, length 0.0378 mm
+    @(134.6359 mm, 89.0438 mm): Track [Net-(U102-~{SAFEBOOT})] on F.Cu, length 1.5785 mm
+[connection_width]: Copper connection too narrow (board setup constraints minimum connection width 0.2000 mm; actual 0.1500 mm) (F.Cu)
+    Rule: board setup constraints; warning
+    @(136.4286 mm, 86.5798 mm): Track [/GNSS_PPS] on F.Cu, length 0.5498 mm
+    @(135.8788 mm, 86.5798 mm): Track [/GNSS_PPS] on F.Cu, length 3.0723 mm
+[connection_width]: Copper connection too narrow (board setup constraints minimum connection width 0.2000 mm; actual 0.1500 mm) (F.Cu)
+    Rule: board setup constraints; warning
+    @(131.3800 mm, 88.4800 mm): Pad 51 [/GNSS_EXTINT] of U102 on F.Cu
+    @(131.3800 mm, 88.4800 mm): Track [/GNSS_EXTINT] on F.Cu, length 1.0267 mm
+[connection_width]: Copper connection too narrow (board setup constraints minimum connection width 0.2000 mm; actual 0.1569 mm) (F.Cu)
+    Rule: board setup constraints; warning
+    @(131.3800 mm, 97.2800 mm): Track [/GNSS_RXD] on F.Cu, length 1.0267 mm
+    @(132.8065 mm, 97.6798 mm): Track [/GNSS_RXD] on F.Cu, length 0.5654 mm
+[connection_width]: Copper connection too narrow (board setup constraints minimum connection width 0.2000 mm; actual 0.1500 mm) (F.Cu)
+    Rule: board setup constraints; warning
+    @(131.3800 mm, 89.5800 mm): Track [Net-(U102-~{SAFEBOOT})] on F.Cu, length 1.0267 mm
+    @(131.3800 mm, 89.5800 mm): Pad 50 [Net-(U102-~{SAFEBOOT})] of U102 on F.Cu
+[connection_width]: Copper connection too narrow (board setup constraints minimum connection width 0.2000 mm; actual 0.1500 mm) (F.Cu)
+    Rule: board setup constraints; warning
+    @(131.3800 mm, 90.6800 mm): Track [/GNSS_RST_N] on F.Cu, length 1.0267 mm
+    @(131.3800 mm, 90.6800 mm): Pad 49 [/GNSS_RST_N] of U102 on F.Cu
+[connection_width]: Copper connection too narrow (board setup constraints minimum connection width 0.2000 mm; actual 0.1500 mm) (F.Cu)
+    Rule: board setup constraints; warning
+    @(133.4695 mm, 97.6798 mm): Track [/GNSS_RXD] on F.Cu, length 0.6630 mm
+    @(135.1069 mm, 99.3172 mm): Track [/GNSS_RXD] on F.Cu, length 2.3156 mm
+[connection_width]: Copper connection too narrow (board setup constraints minimum connection width 0.2000 mm; actual 0.1537 mm) (F.Cu)
+    Rule: board setup constraints; warning
+    @(109.3950 mm, 97.9802 mm): Track [/GNSS_TXD2] on F.Cu, length 0.6585 mm
+    @(109.3950 mm, 94.0556 mm): Track [/GNSS_TXD2] on F.Cu, length 3.9246 mm
+[connection_width]: Copper connection too narrow (board setup constraints minimum connection width 0.2000 mm; actual 0.1500 mm) (F.Cu)
+    Rule: board setup constraints; warning
+    @(140.7900 mm, 84.8900 mm): Track [/GNSS_RST_N] on F.Cu, length 1.4767 mm
+    @(140.7900 mm, 84.8900 mm): Pad 14 [/GNSS_RST_N] of J101 on F.Cu
+[connection_width]: Copper connection too narrow (board setup constraints minimum connection width 0.2000 mm; actual 0.1509 mm) (F.Cu)
+    Rule: board setup constraints; warning
+    @(111.4800 mm, 98.3800 mm): Track [/GNSS_TXD2] on F.Cu, length 1.0267 mm
+    @(110.0535 mm, 97.9802 mm): Track [/GNSS_TXD2] on F.Cu, length 0.5654 mm
+[connection_width]: Copper connection too narrow (board setup constraints minimum connection width 0.2000 mm; actual 0.1590 mm) (F.Cu)
+    Rule: board setup constraints; warning
+    @(136.0415 mm, 91.8135 mm): Via [/GNSS_TXD] on F.Cu - B.Cu
+    @(136.0415 mm, 91.8135 mm): Track [/GNSS_TXD] on F.Cu, length 0.0967 mm
+[connection_width]: Copper connection too narrow (board setup constraints minimum connection width 0.2000 mm; actual 0.1523 mm) (F.Cu)
+    Rule: board setup constraints; warning
+    @(138.2114 mm, 85.5413 mm): Via [/GNSS_RST_N] on F.Cu - B.Cu
+    @(138.2114 mm, 85.5413 mm): Track [/GNSS_RST_N] on F.Cu, length 0.0515 mm
+[connection_width]: Copper connection too narrow (board setup constraints minimum connection width 0.2000 mm; actual 0.1537 mm) (F.Cu)
+    Rule: board setup constraints; warning
+    @(138.1725 mm, 88.7812 mm): Track [/GNSS_TXD2] on F.Cu, length 0.5890 mm
+    @(138.1725 mm, 89.3702 mm): Track [/GNSS_TXD2] on F.Cu, length 0.5410 mm
+[connection_width]: Copper connection too narrow (board setup constraints minimum connection width 0.2000 mm; actual 0.1509 mm) (F.Cu)
+    Rule: board setup constraints; warning
+    @(140.7900 mm, 92.5100 mm): Track [/GNSS_TXD] on F.Cu, length 1.4767 mm
+    @(138.7135 mm, 91.9102 mm): Track [/GNSS_TXD] on F.Cu, length 0.8482 mm
+[connection_width]: Copper connection too narrow (board setup constraints minimum connection width 0.2000 mm; actual 0.1509 mm) (F.Cu)
+    Rule: board setup constraints; warning
+    @(138.7135 mm, 89.3702 mm): Track [/GNSS_TXD2] on F.Cu, length 0.8482 mm
+    @(140.7900 mm, 89.9700 mm): Track [/GNSS_TXD2] on F.Cu, length 1.4767 mm
+[clearance]: Clearance violation (rule 'RF to other nets' clearance 0.5000 mm; actual 0.3561 mm)
+    Rule: RF to other nets; warning
+    @(115.3800 mm, 99.2800 mm): Pad 29 [unconnected-(U102-Reserved-Pad29)] of U102 on F.Cu
+    @(115.8994 mm, 100.5506 mm): Track [Net-(U102-RF_IN)] on F.Cu, length 5.2176 mm
+[clearance]: Clearance violation (rule 'RF to other nets' clearance 0.5000 mm; actual 0.4570 mm)
+    Rule: RF to other nets; warning
+    @(121.6758 mm, 101.4076 mm): Track [Net-(U102-VCC_RF)] on In1.Cu, length 5.5898 mm
+    @(116.1463 mm, 100.5506 mm): Via [Net-(U102-RF_IN)] on F.Cu - B.Cu
+[clearance]: Clearance violation (rule 'RF to other nets' clearance 0.5000 mm; actual 0.2332 mm)
+    Rule: RF to other nets; warning
+    @(115.5131 mm, 100.8347 mm): Track [Net-(U102-VCC_RF)] on In1.Cu, length 15.7209 mm
+    @(116.1463 mm, 100.5506 mm): Via [Net-(U102-RF_IN)] on F.Cu - B.Cu
+[clearance]: Clearance violation (rule 'RF to other nets' clearance 0.5000 mm; actual 0.2486 mm)
+    Rule: RF to other nets; warning
+    @(116.0860 mm, 101.4076 mm): Track [Net-(U102-VCC_RF)] on In1.Cu, length 0.8102 mm
+    @(116.1463 mm, 100.5506 mm): Via [Net-(U102-RF_IN)] on F.Cu - B.Cu
+[clearance]: Clearance violation (rule 'RF to other nets' clearance 0.5000 mm; actual 0.2803 mm)
+    Rule: RF to other nets; warning
+    @(122.5080 mm, 105.1500 mm): Pad 2 [Net-(FB101-Pad1)] of L101 on F.Cu
+    @(122.3978 mm, 106.0503 mm): Via [Net-(D102-A1)] on F.Cu - B.Cu
+[clearance]: Clearance violation (rule 'RF to other nets' clearance 0.5000 mm; actual 0.4970 mm)
+    Rule: RF to other nets; warning
+    @(122.5080 mm, 105.1500 mm): Pad 2 [Net-(FB101-Pad1)] of L101 on F.Cu
+    @(123.4780 mm, 105.3337 mm): Track [Net-(D102-A1)] on F.Cu, length 0.1837 mm
+[clearance]: Clearance violation (rule 'RF to other nets' clearance 0.5000 mm; actual 0.4023 mm)
+    Rule: RF to other nets; warning
+    @(122.5080 mm, 105.1500 mm): Pad 2 [Net-(FB101-Pad1)] of L101 on F.Cu
+    @(122.3978 mm, 106.0503 mm): Track [Net-(D102-A1)] on F.Cu, length 0.3636 mm
+[clearance]: Clearance violation (rule 'RF to other nets' clearance 0.5000 mm; actual 0.2640 mm)
+    Rule: RF to other nets; warning
+    @(122.5080 mm, 105.1500 mm): Pad 2 [Net-(FB101-Pad1)] of L101 on F.Cu
+    @(122.7614 mm, 106.0503 mm): Track [Net-(D102-A1)] on F.Cu, length 1.0134 mm
+[clearance]: Clearance violation (rule 'RF to other nets' clearance 0.5000 mm; actual 0.3552 mm)
+    Rule: RF to other nets; warning
+    @(115.5131 mm, 100.8347 mm): Track [Net-(U102-VCC_RF)] on In1.Cu, length 15.7209 mm
+    @(116.1463 mm, 90.3584 mm): Track [Net-(U102-RF_IN)] on In1.Cu, length 14.5275 mm
+[clearance]: Clearance violation (rule 'RF to other nets' clearance 0.5000 mm; actual 0.4970 mm)
+    Rule: RF to other nets; warning
+    @(122.5080 mm, 105.1500 mm): Pad 2 [Net-(FB101-Pad1)] of L101 on F.Cu
+    @(123.4780 mm, 105.1500 mm): Track [Net-(D102-A1)] on F.Cu, length 1.6420 mm
+[clearance]: Clearance violation (rule 'RF to other nets' clearance 0.5000 mm; actual 0.3366 mm)
+    Rule: RF to other nets; warning
+    @(115.3800 mm, 99.2800 mm): Pad 29 [unconnected-(U102-Reserved-Pad29)] of U102 on F.Cu
+    @(116.1463 mm, 100.5506 mm): Via [Net-(U102-RF_IN)] on F.Cu - B.Cu
+[clearance]: Clearance violation (rule 'RF to other nets' clearance 0.5000 mm; actual 0.3706 mm)
+    Rule: RF to other nets; warning
+    @(116.0860 mm, 101.4076 mm): Track [Net-(U102-VCC_RF)] on In1.Cu, length 0.8102 mm
+    @(116.1463 mm, 100.5506 mm): Track [Net-(U102-RF_IN)] on In1.Cu, length 10.1922 mm
+[clearance]: Clearance violation (rule 'RF to other nets' clearance 0.5000 mm; actual 0.3561 mm)
+    Rule: RF to other nets; warning
+    @(115.3800 mm, 99.2800 mm): Pad 29 [unconnected-(U102-Reserved-Pad29)] of U102 on F.Cu
+    @(116.1463 mm, 100.5506 mm): Track [Net-(U102-RF_IN)] on F.Cu, length 0.2469 mm
+[silk_edge_clearance]: Silkscreen clipped by board edge (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(107.7500 mm, 109.0100 mm): Segment on Edge.Cuts
+    @(107.7950 mm, 109.1700 mm): Footprint text of J102 (J102)
+[silk_edge_clearance]: Silkscreen clipped by board edge (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(107.7500 mm, 109.0100 mm): Segment on Edge.Cuts
+    @(107.9800 mm, 91.7800 mm): Footprint text of U102 (U102)
+[silk_edge_clearance]: Silkscreen clipped by board edge (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(150.7500 mm, 112.0100 mm): Segment on Edge.Cuts
+    @(149.7500 mm, 112.1600 mm): Footprint text of H2 (H2)
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(130.7500 mm, 110.4100 mm): PCB text 'GNSS ANTENNA - REAR FACE' on F.Silkscreen
+    @(123.0000 mm, 109.1700 mm): Pad 2 [GND] of J102 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(138.3025 mm, 104.6500 mm): Footprint text of U101 (U101)
+    @(140.1300 mm, 103.9200 mm): Pad 1 [+3V3_GNSS] of C103 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(138.3025 mm, 104.6500 mm): Footprint text of U101 (U101)
+    @(136.9900 mm, 104.4700 mm): Pad 1 [+3V8_RF] of C101 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(130.7500 mm, 110.4100 mm): PCB text 'GNSS ANTENNA - REAR FACE' on F.Silkscreen
+    @(118.7500 mm, 109.1700 mm): Pad 1 [Net-(D102-A1)] of J102 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(139.3600 mm, 90.1600 mm): Footprint text of TP101 (TP101)
+    @(140.7900 mm, 92.5100 mm): Pad 2 [/GNSS_TXD] of J101 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(139.3600 mm, 90.1600 mm): Footprint text of TP101 (TP101)
+    @(140.7900 mm, 91.2400 mm): Pad 4 [/GNSS_RXD] of J101 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(139.3600 mm, 90.1600 mm): Footprint text of TP101 (TP101)
+    @(140.7900 mm, 89.9700 mm): Pad 6 [/GNSS_TXD2] of J101 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(139.3600 mm, 90.1600 mm): Footprint text of TP101 (TP101)
+    @(140.7900 mm, 88.7000 mm): Pad 8 [/GNSS_RXD2] of J101 on F.Cu
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

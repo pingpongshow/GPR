@@ -1,0 +1,67 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+		0F59E1632D49F169093D5FE8 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Export.swift; sourceTree = "<group>"; };
+		36D7064A55D5749EBBD39C31 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Messages.swift; sourceTree = "<group>"; };
+		4A3081C310EFADAE10B45CDF = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Ntrip.swift; sourceTree = "<group>"; };
+		2EC3AC92096BF8A4D4D517DF = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Processing.swift; sourceTree = "<group>"; };
+		5C5461438E7D75291EB02373 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Protocol.swift; sourceTree = "<group>"; };
+		14778A84E86A410D3C051586 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Recorder.swift; sourceTree = "<group>"; };
+		59127498754573D082991EB5 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceSession.swift; sourceTree = "<group>"; };
+		DAD520ECEE43A1A88A24415F = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BLETransport.swift; sourceTree = "<group>"; };
+		8FE971E853D49E20B04D5F2A = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Transport.swift; sourceTree = "<group>"; };
+		A81477C24E2EB01EB9E2545B = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebSocketTransport.swift; sourceTree = "<group>"; };
+		C1CD6F5A7E261FD65E3BC624 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App.swift; sourceTree = "<group>"; };
+		2090037FF6226B08605C256E = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalibrateView.swift; sourceTree = "<group>"; };
+		98D72F2EFAEE2C4817E64433 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceView.swift; sourceTree = "<group>"; };
+		BC9B7CCDDCE73225234A221D = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapScreen.swift; sourceTree = "<group>"; };
+		2912618978907FA181B7EA30 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectsView.swift; sourceTree = "<group>"; };
+		AA0E7AEEDB12DB0AA8300C81 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScanView.swift; sourceTree = "<group>"; };
+		F6C9878BBCF6DA4630F83445 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SurveyView.swift; sourceTree = "<group>"; };
+		670B0D8DECFA801B40A6F437 = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C40FA96C97AB5EB4B3937F32 = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		6338F69CE52CE0D84D8E61D1 = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GPR1.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DD7575C58801D4DC973335AC = {isa = PBXBuildFile; fileRef = 0F59E1632D49F169093D5FE8; };
+		207B06BD25F66D27A32A5EC2 = {isa = PBXBuildFile; fileRef = 36D7064A55D5749EBBD39C31; };
+		A03998D7C54F6580D9F8EA1E = {isa = PBXBuildFile; fileRef = 4A3081C310EFADAE10B45CDF; };
+		E74CFD584115C51CDDD403F7 = {isa = PBXBuildFile; fileRef = 2EC3AC92096BF8A4D4D517DF; };
+		61E0B6C1DEE6D14958D73EB1 = {isa = PBXBuildFile; fileRef = 5C5461438E7D75291EB02373; };
+		31B0193530F4C7AB9A61A917 = {isa = PBXBuildFile; fileRef = 14778A84E86A410D3C051586; };
+		C83D0ECDF8D1E728094302EE = {isa = PBXBuildFile; fileRef = 59127498754573D082991EB5; };
+		18B28A3032C967E8F1D5A9B8 = {isa = PBXBuildFile; fileRef = DAD520ECEE43A1A88A24415F; };
+		11E8F31BF19D2DA4BD69DFBB = {isa = PBXBuildFile; fileRef = 8FE971E853D49E20B04D5F2A; };
+		7662C4BF3D7DB45BEF35E460 = {isa = PBXBuildFile; fileRef = A81477C24E2EB01EB9E2545B; };
+		BA7A2DD3B693B612004B5535 = {isa = PBXBuildFile; fileRef = C1CD6F5A7E261FD65E3BC624; };
+		C058B98E3ED793BDEDBE67BB = {isa = PBXBuildFile; fileRef = 2090037FF6226B08605C256E; };
+		478765A61658D1177A279644 = {isa = PBXBuildFile; fileRef = 98D72F2EFAEE2C4817E64433; };
+		DCC019358B4801FFEC26DCA1 = {isa = PBXBuildFile; fileRef = BC9B7CCDDCE73225234A221D; };
+		0D03B3C7D000EB6A303E08F1 = {isa = PBXBuildFile; fileRef = 2912618978907FA181B7EA30; };
+		0AD8676FD13F364708B0FE0B = {isa = PBXBuildFile; fileRef = AA0E7AEEDB12DB0AA8300C81; };
+		AAED6456BCA8FC90807CE1F2 = {isa = PBXBuildFile; fileRef = F6C9878BBCF6DA4630F83445; };
+		5CCF8E03F5AE5CA20556196B = {isa = PBXBuildFile; fileRef = 670B0D8DECFA801B40A6F437; };
+		4C2D1E037169573405D2E8C3 = {isa = PBXGroup; children = (17FBF40AA71D63947F91B7E6, 185FFCF7467651B18651BC2C, 41BB69500D98BE9535C3A6A1, 84D65F440BC8B5D7AC1A0C9D, D4D6CD47699F8BA206846107, ); path = GPR1; sourceTree = "<group>"; };
+		17FBF40AA71D63947F91B7E6 = {isa = PBXGroup; children = (0F59E1632D49F169093D5FE8, 36D7064A55D5749EBBD39C31, 4A3081C310EFADAE10B45CDF, 2EC3AC92096BF8A4D4D517DF, 5C5461438E7D75291EB02373, 14778A84E86A410D3C051586, ); path = Core; sourceTree = "<group>"; };
+		185FFCF7467651B18651BC2C = {isa = PBXGroup; children = (670B0D8DECFA801B40A6F437, C40FA96C97AB5EB4B3937F32, ); path = Resources; sourceTree = "<group>"; };
+		41BB69500D98BE9535C3A6A1 = {isa = PBXGroup; children = (59127498754573D082991EB5, ); path = Session; sourceTree = "<group>"; };
+		84D65F440BC8B5D7AC1A0C9D = {isa = PBXGroup; children = (DAD520ECEE43A1A88A24415F, 8FE971E853D49E20B04D5F2A, A81477C24E2EB01EB9E2545B, ); path = Transport; sourceTree = "<group>"; };
+		D4D6CD47699F8BA206846107 = {isa = PBXGroup; children = (C1CD6F5A7E261FD65E3BC624, 2090037FF6226B08605C256E, 98D72F2EFAEE2C4817E64433, BC9B7CCDDCE73225234A221D, 2912618978907FA181B7EA30, AA0E7AEEDB12DB0AA8300C81, F6C9878BBCF6DA4630F83445, ); path = Views; sourceTree = "<group>"; };
+		43327175E3C0E96DAA29407D = {isa = PBXGroup; children = (6338F69CE52CE0D84D8E61D1, ); name = Products; sourceTree = "<group>"; };
+		66ADC382DA4DC6DC7D4A96AB = {isa = PBXGroup; children = (4C2D1E037169573405D2E8C3, 43327175E3C0E96DAA29407D, ); sourceTree = "<group>"; };
+		9B8363A7F9556A4BD8748156 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (DD7575C58801D4DC973335AC, 207B06BD25F66D27A32A5EC2, A03998D7C54F6580D9F8EA1E, E74CFD584115C51CDDD403F7, 61E0B6C1DEE6D14958D73EB1, 31B0193530F4C7AB9A61A917, C83D0ECDF8D1E728094302EE, 18B28A3032C967E8F1D5A9B8, 11E8F31BF19D2DA4BD69DFBB, 7662C4BF3D7DB45BEF35E460, BA7A2DD3B693B612004B5535, C058B98E3ED793BDEDBE67BB, 478765A61658D1177A279644, DCC019358B4801FFEC26DCA1, 0D03B3C7D000EB6A303E08F1, 0AD8676FD13F364708B0FE0B, AAED6456BCA8FC90807CE1F2, ); runOnlyForDeploymentPostprocessing = 0; };
+		5010BFD69C20FA7FBE8CFA92 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (5CCF8E03F5AE5CA20556196B, ); runOnlyForDeploymentPostprocessing = 0; };
+		0CEF5DA90D5486171096BB19 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = ( ); runOnlyForDeploymentPostprocessing = 0; };
+		11D385DF3612D416E4C5CF9D = {isa = XCBuildConfiguration; buildSettings = { ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; CLANG_ENABLE_OBJC_ARC = YES; DEBUG_INFORMATION_FORMAT = dwarf; ENABLE_STRICT_OBJC_MSGSEND = YES; ENABLE_TESTABILITY = YES; GCC_C_LANGUAGE_STANDARD = gnu17; GCC_OPTIMIZATION_LEVEL = 0; IPHONEOS_DEPLOYMENT_TARGET = 17.0; MTL_FAST_MATH = YES; ONLY_ACTIVE_ARCH = YES; SDKROOT = iphoneos; SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG; SWIFT_OPTIMIZATION_LEVEL = -Onone; SWIFT_VERSION = 5.0; }; name = Debug; };
+		1F9494DB19DEA74082D3E6D0 = {isa = XCBuildConfiguration; buildSettings = { ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; CLANG_ENABLE_OBJC_ARC = YES; DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym"; ENABLE_STRICT_OBJC_MSGSEND = YES; GCC_C_LANGUAGE_STANDARD = gnu17; IPHONEOS_DEPLOYMENT_TARGET = 17.0; MTL_FAST_MATH = YES; SDKROOT = iphoneos; SWIFT_COMPILATION_MODE = wholemodule; SWIFT_OPTIMIZATION_LEVEL = -O; SWIFT_VERSION = 5.0; VALIDATE_PRODUCT = YES; }; name = Release; };
+		C003620FAA6892695CC3CC7F = {isa = XCBuildConfiguration; buildSettings = { ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; ENABLE_PREVIEWS = YES; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_FILE = GPR1/Resources/Info.plist; INFOPLIST_KEY_CFBundleDisplayName = "GPR-1"; INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities"; INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "Connects to the GPR-1 radar for control, status and positioning."; INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Streams live radar data from the GPR-1 over its Wi-Fi network."; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_UILaunchScreen_Generation = YES; INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"; INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks"; MARKETING_VERSION = 1.0; PRODUCT_BUNDLE_IDENTIFIER = com.gpr1.app; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_EMIT_LOC_STRINGS = YES; TARGETED_DEVICE_FAMILY = "1,2"; }; name = Debug; };
+		94B2A56801FFC06439DEEB2C = {isa = XCBuildConfiguration; buildSettings = { ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; ENABLE_PREVIEWS = YES; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_FILE = GPR1/Resources/Info.plist; INFOPLIST_KEY_CFBundleDisplayName = "GPR-1"; INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities"; INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "Connects to the GPR-1 radar for control, status and positioning."; INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Streams live radar data from the GPR-1 over its Wi-Fi network."; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_UILaunchScreen_Generation = YES; INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"; INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks"; MARKETING_VERSION = 1.0; PRODUCT_BUNDLE_IDENTIFIER = com.gpr1.app; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_EMIT_LOC_STRINGS = YES; TARGETED_DEVICE_FAMILY = "1,2"; }; name = Release; };
+		209D5B686F4DD52FDE67EA45 = {isa = XCConfigurationList; buildConfigurations = (11D385DF3612D416E4C5CF9D, 1F9494DB19DEA74082D3E6D0, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		C66ACB10909D144A5F9E9666 = {isa = XCConfigurationList; buildConfigurations = (C003620FAA6892695CC3CC7F, 94B2A56801FFC06439DEEB2C, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		5625F4BEDE542328A0A45CEC = {isa = PBXNativeTarget; buildConfigurationList = C66ACB10909D144A5F9E9666; buildPhases = (9B8363A7F9556A4BD8748156, 0CEF5DA90D5486171096BB19, 5010BFD69C20FA7FBE8CFA92, ); buildRules = ( ); dependencies = ( ); name = GPR1; productName = GPR1; productReference = 6338F69CE52CE0D84D8E61D1; productType = "com.apple.product-type.application"; };
+		98F54143AB4E86B28C3AFEE0 = {isa = PBXProject; attributes = { BuildIndependentTargetsInParallel = 1; LastSwiftUpdateCheck = 1600; LastUpgradeCheck = 1600; }; buildConfigurationList = 209D5B686F4DD52FDE67EA45; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, Base, ); mainGroup = 66ADC382DA4DC6DC7D4A96AB; productRefGroup = 43327175E3C0E96DAA29407D; projectDirPath = ""; projectRoot = ""; targets = (5625F4BEDE542328A0A45CEC, ); };
+	};
+	rootObject = 98F54143AB4E86B28C3AFEE0;
+}

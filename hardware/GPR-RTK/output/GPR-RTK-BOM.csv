@@ -1,0 +1,16 @@
+Category,Qty,References,Value,Spec,Manufacturer,MPN,Footprint,Note,Unit $ (est),Ext $ (est)
+Positioning and sensing,1,U102,ZED-F9P-05B,,u-blox,ZED-F9P-05B,ublox_ZED,,128.00,128.00
+Power,1,U101,TPS7A2033PDBVR,,Texas Instruments,TPS7A2033PDBVR,SOT-23-5,,0.45,0.45
+Power,1,D102,PGB1010603MR,,Littelfuse,PGB1010603MR,R_0603_1608Metric,,0.35,0.35
+Interface and protection,1,D101,RTK,,Lite-On,LTST-C170KGKT (green 0805),LED_0805_2012Metric,,0.20,0.20
+Connectors,1,J102,GNSS_ANT,,Amphenol RF,132289,SMA_Amphenol_132289_EdgeMount,active L1/L2 antenna,8.70,8.70
+Connectors,1,J101,TO_MAIN,,Samtec,CLP-108-02-L-D,PinHeader_2x08_P1.27mm_Vertical_SMD,mates with J801 (FTSH-108-01-L-DV-K) on the main board,2.50,2.50
+Passives,2,C101 C103,1u,0805 X7R 10 V,Murata/Samsung/TDK,,C_0805_2012Metric,,0.12,0.24
+Passives,1,C102,10u,0805 X7R 10 V,Murata/Samsung/TDK,,C_0805_2012Metric,,0.12,0.12
+Passives,1,C105,2.2u,0805 X7R 10 V,Murata/Samsung/TDK,,C_0805_2012Metric,,0.12,0.12
+Passives,1,L101,47n,0402 inductor,Murata,LQG15HS47NJ02D,L_0402_1005Metric,,0.10,0.10
+Passives,1,FB101,BLM15HB121SH1,,Murata,BLM15HB121SH1D,L_0603_1608Metric,,0.10,0.10
+Passives,2,C104 C107,100n,0402 X7R 16 V,Murata/Samsung/TDK,,C_0402_1005Metric,,0.03,0.06
+Passives,1,C106,47p,0402 C0G/NP0 50 V,Murata/Samsung/TDK,,C_0402_1005Metric,"C0G, 50R line",0.03,0.03
+Passives,1,R102,10,0805 1%,Yageo,RC0805FR-0710RL,R_0805_2012Metric,,0.02,0.02
+Passives,1,R101,1k,0805 1%,Yageo,RC0805FR-071KL,R_0805_2012Metric,,0.02,0.02

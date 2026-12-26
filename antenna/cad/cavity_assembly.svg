@@ -1,0 +1,299 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="420mm" height="297mm" viewBox="0 0 420 297">
+<defs>
+  <marker id="ar" markerWidth="2.8" markerHeight="2.0" refX="2.6" refY="0.8"
+          orient="auto" markerUnits="userSpaceOnUse">
+    <path d="M0,0 L2.7,0.8 L0,1.6 z" fill="#000"/>
+  </marker>
+  <pattern id="ply" width="2.2" height="2.2" patternTransform="rotate(45)"
+           patternUnits="userSpaceOnUse">
+    <line x1="0" y1="0" x2="0" y2="2.2" stroke="#000" stroke-width="0.14"/>
+  </pattern>
+  <pattern id="absorb" width="1.8" height="1.8" patternUnits="userSpaceOnUse">
+    <rect width="1.8" height="1.8" fill="#e8e8e8"/>
+    <circle cx="0.9" cy="0.9" r="0.28" fill="#555"/>
+  </pattern>
+  <pattern id="skid" width="2.0" height="2.0" patternTransform="rotate(-45)"
+           patternUnits="userSpaceOnUse">
+    <line x1="0" y1="0" x2="0" y2="2.0" stroke="#000" stroke-width="0.12"/>
+  </pattern>
+</defs>
+<rect x="8.000" y="8.000" width="404.000" height="281.000" fill="none" stroke="#000" stroke-width="0.500"/>
+<rect x="10.000" y="10.000" width="400.000" height="277.000" fill="none" stroke="#000" stroke-width="0.180"/>
+<text x="90.000" y="27.167" font-family="Helvetica, Arial, sans-serif" font-size="4.20" fill="#000" text-anchor="middle" font-weight="bold">PLAN  —  skid plate removed, viewed from the ground face</text>
+<text x="90.000" y="32.167" font-family="Helvetica, Arial, sans-serif" font-size="2.40" fill="#000" text-anchor="middle" font-weight="normal">scale 1:3   +X = dipole axis, +Y across, origin at cavity centre</text>
+<rect x="31.333" y="44.167" width="117.333" height="135.667" fill="none" stroke="#000" stroke-width="0.180" stroke-dasharray="3,1.5"/>
+<rect x="38.000" y="50.833" width="104.000" height="122.333" fill="url(#ply)" stroke="#000" stroke-width="0.350"/>
+<rect x="40.000" y="52.833" width="100.000" height="118.333" fill="#fff" stroke="#000" stroke-width="0.350"/>
+<rect x="43.333" y="114.500" width="93.333" height="53.333" fill="url(#absorb)" stroke="#000" stroke-width="0.180" stroke-dasharray="1.2,1.2"/>
+<rect x="43.333" y="56.167" width="93.333" height="53.333" fill="url(#absorb)" stroke="#000" stroke-width="0.180" stroke-dasharray="1.2,1.2"/>
+<rect x="43.333" y="114.500" width="93.333" height="53.333" fill="none" stroke="#000" stroke-width="0.350"/>
+<polygon points="89.000,141.167 44.333,166.955 44.333,115.378" fill="#f0b9a8" stroke="#000" stroke-width="0.180"/>
+<polygon points="91.000,141.167 135.667,166.955 135.667,115.378" fill="#f0b9a8" stroke="#000" stroke-width="0.180"/>
+<rect x="43.333" y="56.167" width="93.333" height="53.333" fill="none" stroke="#000" stroke-width="0.350"/>
+<polygon points="89.000,82.833 44.333,108.622 44.333,57.045" fill="#f0b9a8" stroke="#000" stroke-width="0.180"/>
+<polygon points="91.000,82.833 135.667,108.622 135.667,57.045" fill="#f0b9a8" stroke="#000" stroke-width="0.180"/>
+<rect x="40.000" y="111.833" width="100.000" height="0.550" fill="#000" stroke="#000" stroke-width="0.600"/>
+<circle cx="90.000" cy="163.833" r="3.000" fill="none" stroke="#000" stroke-width="0.180" stroke-dasharray="1.5,1"/>
+<circle cx="90.000" cy="163.833" r="1.392" fill="#fff" stroke="#000" stroke-width="0.350"/>
+<circle cx="90.000" cy="60.167" r="3.000" fill="none" stroke="#000" stroke-width="0.180" stroke-dasharray="1.5,1"/>
+<circle cx="90.000" cy="60.167" r="1.392" fill="#fff" stroke="#000" stroke-width="0.350"/>
+<circle cx="128.333" cy="162.000" r="3.417" fill="none" stroke="#000" stroke-width="0.350" stroke-dasharray="2,1"/>
+<circle cx="128.333" cy="62.000" r="3.417" fill="none" stroke="#000" stroke-width="0.350" stroke-dasharray="2,1"/>
+<rect x="71.667" y="153.333" width="15.000" height="9.333" fill="none" stroke="#000" stroke-width="0.180" stroke-dasharray="2,1"/>
+<text x="79.167" y="159.000" font-family="Helvetica, Arial, sans-serif" font-size="2.20" fill="#000" text-anchor="middle" font-weight="normal">ID BD</text>
+<polyline points="90.000,163.833 110.000,169.500 128.333,162.000" fill="none" stroke="#0a6" stroke-width="0.280" stroke-dasharray="2,1.4"/>
+<polyline points="90.000,60.167 110.000,54.500 128.333,62.000" fill="none" stroke="#0a6" stroke-width="0.280" stroke-dasharray="2,1.4"/>
+<circle cx="76.667" cy="162.500" r="0.883" fill="none" stroke="#000" stroke-width="0.180"/>
+<circle cx="103.333" cy="162.500" r="0.883" fill="none" stroke="#000" stroke-width="0.180"/>
+<circle cx="76.667" cy="119.833" r="0.883" fill="none" stroke="#000" stroke-width="0.180"/>
+<circle cx="103.333" cy="119.833" r="0.883" fill="none" stroke="#000" stroke-width="0.180"/>
+<circle cx="103.333" cy="61.500" r="0.883" fill="none" stroke="#000" stroke-width="0.180"/>
+<circle cx="76.667" cy="61.500" r="0.883" fill="none" stroke="#000" stroke-width="0.180"/>
+<circle cx="103.333" cy="104.167" r="0.883" fill="none" stroke="#000" stroke-width="0.180"/>
+<circle cx="76.667" cy="104.167" r="0.883" fill="none" stroke="#000" stroke-width="0.180"/>
+<text x="90.000" y="128.167" font-family="Helvetica, Arial, sans-serif" font-size="3.20" fill="#000" text-anchor="middle" font-weight="bold">Tx ELEMENT</text>
+<text x="90.000" y="69.833" font-family="Helvetica, Arial, sans-serif" font-size="3.20" fill="#000" text-anchor="middle" font-weight="bold">Rx ELEMENT</text>
+<line x1="152.500" y1="52.000" x2="90.000" y2="60.167" stroke="#000" stroke-width="0.180" marker-end="url(#ar)"/>
+<line x1="152.500" y1="52.000" x2="154.000" y2="52.000" stroke="#000" stroke-width="0.180"/>
+<text x="155.000" y="52.800" font-family="Helvetica, Arial, sans-serif" font-size="2.20" fill="#000" text-anchor="start" font-weight="normal">J1 vertical SMA jack at board (140, 12), FITTED</text>
+<text x="155.000" y="55.900" font-family="Helvetica, Arial, sans-serif" font-size="2.20" fill="#000" text-anchor="start" font-weight="normal">FROM THE BACK so the body points +Z, into the</text>
+<text x="155.000" y="59.000" font-family="Helvetica, Arial, sans-serif" font-size="2.20" fill="#000" text-anchor="start" font-weight="normal">cavity. Nothing overhangs the board outline.</text>
+<line x1="152.500" y1="70.000" x2="123.333" y2="61.500" stroke="#000" stroke-width="0.180" marker-end="url(#ar)"/>
+<line x1="152.500" y1="70.000" x2="154.000" y2="70.000" stroke="#000" stroke-width="0.180"/>
+<text x="155.000" y="70.800" font-family="Helvetica, Arial, sans-serif" font-size="2.20" fill="#000" text-anchor="start" font-weight="normal">M3 nylon spacer, 4 per element,</text>
+<text x="155.000" y="73.900" font-family="Helvetica, Arial, sans-serif" font-size="2.20" fill="#000" text-anchor="start" font-weight="normal">board holes (100/180, 16/144)</text>
+<line x1="152.500" y1="86.000" x2="140.000" y2="88.667" stroke="#000" stroke-width="0.180" marker-end="url(#ar)"/>
+<line x1="152.500" y1="86.000" x2="154.000" y2="86.000" stroke="#000" stroke-width="0.180"/>
+<text x="155.000" y="86.800" font-family="Helvetica, Arial, sans-serif" font-size="2.20" fill="#000" text-anchor="start" font-weight="normal">cavity wall 6 mm birch ply,</text>
+<text x="155.000" y="89.900" font-family="Helvetica, Arial, sans-serif" font-size="2.20" fill="#000" text-anchor="start" font-weight="normal">foil lined on the inside face</text>
+<line x1="152.500" y1="102.000" x2="140.000" y2="112.000" stroke="#000" stroke-width="0.180" marker-end="url(#ar)"/>
+<line x1="152.500" y1="102.000" x2="154.000" y2="102.000" stroke="#000" stroke-width="0.180"/>
+<text x="155.000" y="102.800" font-family="Helvetica, Arial, sans-serif" font-size="2.20" fill="#000" text-anchor="start" font-weight="normal">SEPTUM 1.0 mm aluminium, full height, unbroken;</text>
+<text x="155.000" y="105.900" font-family="Helvetica, Arial, sans-serif" font-size="2.20" fill="#000" text-anchor="start" font-weight="normal">bonded to the lining on all 3 buried edges</text>
+<line x1="152.500" y1="120.000" x2="110.000" y2="108.622" stroke="#000" stroke-width="0.180" marker-end="url(#ar)"/>
+<line x1="152.500" y1="120.000" x2="154.000" y2="120.000" stroke="#000" stroke-width="0.180"/>
+<text x="155.000" y="120.800" font-family="Helvetica, Arial, sans-serif" font-size="2.20" fill="#000" text-anchor="start" font-weight="normal">15 channel between boards: board edge 7.5 and</text>
+<text x="155.000" y="123.900" font-family="Helvetica, Arial, sans-serif" font-size="2.20" fill="#000" text-anchor="start" font-weight="normal">copper 9.6 clear of the septum face</text>
+<line x1="152.500" y1="140.000" x2="128.333" y2="62.000" stroke="#000" stroke-width="0.180" marker-end="url(#ar)"/>
+<line x1="152.500" y1="140.000" x2="154.000" y2="140.000" stroke="#000" stroke-width="0.180"/>
+<text x="155.000" y="140.800" font-family="Helvetica, Arial, sans-serif" font-size="2.20" fill="#000" text-anchor="start" font-weight="normal">M20 gland per cavity half (hidden in the back</text>
+<text x="155.000" y="143.900" font-family="Helvetica, Arial, sans-serif" font-size="2.20" fill="#000" text-anchor="start" font-weight="normal">panel): no coax crosses the septum</text>
+<line x1="152.500" y1="158.000" x2="90.000" y2="141.167" stroke="#000" stroke-width="0.180" marker-end="url(#ar)"/>
+<line x1="152.500" y1="158.000" x2="154.000" y2="158.000" stroke="#000" stroke-width="0.180"/>
+<text x="155.000" y="158.800" font-family="Helvetica, Arial, sans-serif" font-size="2.20" fill="#000" text-anchor="start" font-weight="normal">Tx and Rx are the SAME board; Rx is fitted</text>
+<text x="155.000" y="161.900" font-family="Helvetica, Arial, sans-serif" font-size="2.20" fill="#000" text-anchor="start" font-weight="normal">rotated 180 deg about Z. Dipole axis unchanged,</text>
+<text x="155.000" y="165.000" font-family="Helvetica, Arial, sans-serif" font-size="2.20" fill="#000" text-anchor="start" font-weight="normal">so the two remain co-polarised.</text>
+<line x1="152.500" y1="178.000" x2="79.167" y2="158.000" stroke="#000" stroke-width="0.180" marker-end="url(#ar)"/>
+<line x1="152.500" y1="178.000" x2="154.000" y2="178.000" stroke="#000" stroke-width="0.180"/>
+<text x="155.000" y="178.800" font-family="Helvetica, Arial, sans-serif" font-size="2.20" fill="#000" text-anchor="start" font-weight="normal">ID board on the inside of the back panel</text>
+<line x1="113.333" y1="37.667" x2="113.333" y2="48.167" stroke="#000" stroke-width="0.450"/>
+<line x1="113.333" y1="175.833" x2="113.333" y2="186.333" stroke="#000" stroke-width="0.450"/>
+<line x1="113.333" y1="48.167" x2="113.333" y2="175.833" stroke="#000" stroke-width="0.250" stroke-dasharray="6,2,1.2,2"/>
+<line x1="113.333" y1="37.667" x2="120.333" y2="37.667" stroke="#000" stroke-width="0.45" marker-end="url(#ar)"/>
+<text x="121.833" y="38.667" font-family="Helvetica, Arial, sans-serif" font-size="3.00" fill="#000" text-anchor="start" font-weight="bold">A</text>
+<line x1="113.333" y1="186.333" x2="120.333" y2="186.333" stroke="#000" stroke-width="0.45" marker-end="url(#ar)"/>
+<text x="121.833" y="187.333" font-family="Helvetica, Arial, sans-serif" font-size="3.00" fill="#000" text-anchor="start" font-weight="bold">A</text>
+<line x1="40.000" y1="191.833" x2="140.000" y2="191.833" stroke="#000" stroke-width="0.180"/>
+<line x1="90.000" y1="191.833" x2="140.000" y2="191.833" stroke="#000" stroke-width="0.180" marker-end="url(#ar)"/>
+<line x1="90.000" y1="191.833" x2="40.000" y2="191.833" stroke="#000" stroke-width="0.180" marker-end="url(#ar)"/>
+<line x1="40.000" y1="171.167" x2="40.000" y2="192.833" stroke="#000" stroke-width="0.180"/>
+<line x1="140.000" y1="171.167" x2="140.000" y2="192.833" stroke="#000" stroke-width="0.180"/>
+<text x="90.000" y="194.953" font-family="Helvetica, Arial, sans-serif" font-size="2.40" fill="#000" text-anchor="middle" font-weight="normal">300 cavity X</text>
+<line x1="38.000" y1="197.833" x2="142.000" y2="197.833" stroke="#000" stroke-width="0.180"/>
+<line x1="90.000" y1="197.833" x2="142.000" y2="197.833" stroke="#000" stroke-width="0.180" marker-end="url(#ar)"/>
+<line x1="90.000" y1="197.833" x2="38.000" y2="197.833" stroke="#000" stroke-width="0.180" marker-end="url(#ar)"/>
+<line x1="38.000" y1="173.167" x2="38.000" y2="198.833" stroke="#000" stroke-width="0.180"/>
+<line x1="142.000" y1="173.167" x2="142.000" y2="198.833" stroke="#000" stroke-width="0.180"/>
+<text x="90.000" y="200.953" font-family="Helvetica, Arial, sans-serif" font-size="2.40" fill="#000" text-anchor="middle" font-weight="normal">312 box outer</text>
+<line x1="31.333" y1="203.833" x2="148.667" y2="203.833" stroke="#000" stroke-width="0.180"/>
+<line x1="90.000" y1="203.833" x2="148.667" y2="203.833" stroke="#000" stroke-width="0.180" marker-end="url(#ar)"/>
+<line x1="90.000" y1="203.833" x2="31.333" y2="203.833" stroke="#000" stroke-width="0.180" marker-end="url(#ar)"/>
+<line x1="31.333" y1="179.833" x2="31.333" y2="204.833" stroke="#000" stroke-width="0.180"/>
+<line x1="148.667" y1="179.833" x2="148.667" y2="204.833" stroke="#000" stroke-width="0.180"/>
+<text x="90.000" y="206.953" font-family="Helvetica, Arial, sans-serif" font-size="2.40" fill="#000" text-anchor="middle" font-weight="normal">352 skid plate, over cleats</text>
+<line x1="44.333" y1="86.833" x2="135.667" y2="86.833" stroke="#000" stroke-width="0.180"/>
+<line x1="90.000" y1="86.833" x2="135.667" y2="86.833" stroke="#000" stroke-width="0.180" marker-end="url(#ar)"/>
+<line x1="90.000" y1="86.833" x2="44.333" y2="86.833" stroke="#000" stroke-width="0.180" marker-end="url(#ar)"/>
+<text x="90.000" y="85.633" font-family="Helvetica, Arial, sans-serif" font-size="2.40" fill="#000" text-anchor="middle" font-weight="normal">274 tip to tip</text>
+<line x1="44.333" y1="145.167" x2="135.667" y2="145.167" stroke="#000" stroke-width="0.180"/>
+<line x1="90.000" y1="145.167" x2="135.667" y2="145.167" stroke="#000" stroke-width="0.180" marker-end="url(#ar)"/>
+<line x1="90.000" y1="145.167" x2="44.333" y2="145.167" stroke="#000" stroke-width="0.180" marker-end="url(#ar)"/>
+<text x="90.000" y="143.967" font-family="Helvetica, Arial, sans-serif" font-size="2.40" fill="#000" text-anchor="middle" font-weight="normal">274 tip to tip</text>
+<line x1="21.333" y1="52.833" x2="21.333" y2="171.167" stroke="#000" stroke-width="0.180"/>
+<line x1="21.333" y1="112.000" x2="21.333" y2="171.167" stroke="#000" stroke-width="0.180" marker-end="url(#ar)"/>
+<line x1="21.333" y1="112.000" x2="21.333" y2="52.833" stroke="#000" stroke-width="0.180" marker-end="url(#ar)"/>
+<line x1="40.000" y1="52.833" x2="20.333" y2="52.833" stroke="#000" stroke-width="0.180"/>
+<line x1="40.000" y1="171.167" x2="20.333" y2="171.167" stroke="#000" stroke-width="0.180"/>
+<text x="20.233" y="112.000" font-family="Helvetica, Arial, sans-serif" font-size="2.40" fill="#000" text-anchor="middle" font-weight="normal" transform="rotate(-90.00 20.233 112.000)">355 cavity Y</text>
+<line x1="13.333" y1="44.167" x2="13.333" y2="179.833" stroke="#000" stroke-width="0.180"/>
+<line x1="13.333" y1="112.000" x2="13.333" y2="179.833" stroke="#000" stroke-width="0.180" marker-end="url(#ar)"/>
+<line x1="13.333" y1="112.000" x2="13.333" y2="44.167" stroke="#000" stroke-width="0.180" marker-end="url(#ar)"/>
+<line x1="31.333" y1="44.167" x2="12.333" y2="44.167" stroke="#000" stroke-width="0.180"/>
+<line x1="31.333" y1="179.833" x2="12.333" y2="179.833" stroke="#000" stroke-width="0.180"/>
+<text x="12.233" y="112.000" font-family="Helvetica, Arial, sans-serif" font-size="2.40" fill="#000" text-anchor="middle" font-weight="normal" transform="rotate(-90.00 12.233 112.000)">407 over cleats</text>
+<line x1="28.333" y1="82.833" x2="28.333" y2="141.167" stroke="#000" stroke-width="0.180"/>
+<line x1="28.333" y1="112.000" x2="28.333" y2="141.167" stroke="#000" stroke-width="0.180" marker-end="url(#ar)"/>
+<line x1="28.333" y1="112.000" x2="28.333" y2="82.833" stroke="#000" stroke-width="0.180" marker-end="url(#ar)"/>
+<text x="27.233" y="112.000" font-family="Helvetica, Arial, sans-serif" font-size="2.40" fill="#000" text-anchor="middle" font-weight="normal" transform="rotate(-90.00 27.233 112.000)">175 element pitch</text>
+<line x1="140.667" y1="56.167" x2="140.667" y2="109.500" stroke="#000" stroke-width="0.180"/>
+<line x1="140.667" y1="82.833" x2="140.667" y2="109.500" stroke="#000" stroke-width="0.180" marker-end="url(#ar)"/>
+<line x1="140.667" y1="82.833" x2="140.667" y2="56.167" stroke="#000" stroke-width="0.180" marker-end="url(#ar)"/>
+<text x="139.567" y="82.833" font-family="Helvetica, Arial, sans-serif" font-size="2.40" fill="#000" text-anchor="middle" font-weight="normal" transform="rotate(-90.00 139.567 82.833)">160 board Y</text>
+<text x="302.000" y="30.000" font-family="Helvetica, Arial, sans-serif" font-size="4.20" fill="#000" text-anchor="middle" font-weight="bold">SECTION A–A   (plane X = +70, viewed towards +X)</text>
+<text x="302.000" y="35.000" font-family="Helvetica, Arial, sans-serif" font-size="2.40" fill="#000" text-anchor="middle" font-weight="normal">scale 1:2.5   +Y to the right, +Z up the page</text>
+<rect x="243.333" y="77.000" width="117.333" height="1.000" fill="url(#skid)" stroke="#000" stroke-width="0.350"/>
+<rect x="234.167" y="70.333" width="6.667" height="6.667" fill="url(#ply)" stroke="#000" stroke-width="0.350"/>
+<rect x="240.833" y="53.667" width="2.000" height="23.333" fill="url(#ply)" stroke="#000" stroke-width="0.350"/>
+<rect x="363.167" y="70.333" width="6.667" height="6.667" fill="url(#ply)" stroke="#000" stroke-width="0.350"/>
+<rect x="361.167" y="53.667" width="2.000" height="23.333" fill="url(#ply)" stroke="#000" stroke-width="0.350"/>
+<rect x="240.833" y="51.667" width="122.333" height="2.000" fill="url(#ply)" stroke="#000" stroke-width="0.350"/>
+<rect x="301.833" y="53.667" width="0.333" height="23.333" fill="#000" stroke="#000" stroke-width="0.600"/>
+<rect x="246.167" y="73.800" width="53.333" height="0.533" fill="#2a6f3a" stroke="#000" stroke-width="0.350"/>
+<rect x="246.167" y="71.683" width="53.333" height="2.117" fill="url(#absorb)" stroke="#000" stroke-width="0.180"/>
+<rect x="246.167" y="69.567" width="53.333" height="2.117" fill="url(#absorb)" stroke="#000" stroke-width="0.180"/>
+<line x1="246.167" y1="74.333" x2="299.500" y2="74.333" stroke="#b35" stroke-width="0.500"/>
+<rect x="304.500" y="73.800" width="53.333" height="0.533" fill="#2a6f3a" stroke="#000" stroke-width="0.350"/>
+<rect x="304.500" y="71.683" width="53.333" height="2.117" fill="url(#absorb)" stroke="#000" stroke-width="0.180"/>
+<rect x="304.500" y="69.567" width="53.333" height="2.117" fill="url(#absorb)" stroke="#000" stroke-width="0.180"/>
+<line x1="304.500" y1="74.333" x2="357.833" y2="74.333" stroke="#b35" stroke-width="0.500"/>
+<rect x="248.775" y="70.467" width="2.783" height="3.333" fill="#bbb" stroke="#000" stroke-width="0.180" stroke-dasharray="1.5,1"/>
+<rect x="248.667" y="65.467" width="3.000" height="5.000" fill="none" stroke="#000" stroke-width="0.180" stroke-dasharray="1.5,1"/>
+<rect x="352.442" y="70.467" width="2.783" height="3.333" fill="#bbb" stroke="#000" stroke-width="0.180" stroke-dasharray="1.5,1"/>
+<rect x="352.333" y="65.467" width="3.000" height="5.000" fill="none" stroke="#000" stroke-width="0.180" stroke-dasharray="1.5,1"/>
+<polyline points="242.833,77.000 242.833,53.667 361.167,53.667 361.167,77.000" fill="none" stroke="#c60" stroke-width="0.7"/>
+<line x1="230.167" y1="57.333" x2="242.833" y2="63.000" stroke="#000" stroke-width="0.180" marker-end="url(#ar)"/>
+<text x="229.667" y="58.103" font-family="Helvetica, Arial, sans-serif" font-size="2.20" fill="#000" text-anchor="end" font-weight="normal">Al foil lining, all faces</text>
+<line x1="242.833" y1="85.000" x2="361.167" y2="85.000" stroke="#000" stroke-width="0.180"/>
+<line x1="302.000" y1="85.000" x2="361.167" y2="85.000" stroke="#000" stroke-width="0.180" marker-end="url(#ar)"/>
+<line x1="302.000" y1="85.000" x2="242.833" y2="85.000" stroke="#000" stroke-width="0.180" marker-end="url(#ar)"/>
+<line x1="242.833" y1="78.000" x2="242.833" y2="86.000" stroke="#000" stroke-width="0.180"/>
+<line x1="361.167" y1="78.000" x2="361.167" y2="86.000" stroke="#000" stroke-width="0.180"/>
+<text x="302.000" y="88.120" font-family="Helvetica, Arial, sans-serif" font-size="2.40" fill="#000" text-anchor="middle" font-weight="normal">355 cavity Y</text>
+<line x1="304.500" y1="92.000" x2="357.833" y2="92.000" stroke="#000" stroke-width="0.180"/>
+<line x1="331.167" y1="92.000" x2="357.833" y2="92.000" stroke="#000" stroke-width="0.180" marker-end="url(#ar)"/>
+<line x1="331.167" y1="92.000" x2="304.500" y2="92.000" stroke="#000" stroke-width="0.180" marker-end="url(#ar)"/>
+<text x="331.167" y="95.120" font-family="Helvetica, Arial, sans-serif" font-size="2.40" fill="#000" text-anchor="middle" font-weight="normal">160 board</text>
+<line x1="234.167" y1="99.000" x2="369.833" y2="99.000" stroke="#000" stroke-width="0.180"/>
+<line x1="302.000" y1="99.000" x2="369.833" y2="99.000" stroke="#000" stroke-width="0.180" marker-end="url(#ar)"/>
+<line x1="302.000" y1="99.000" x2="234.167" y2="99.000" stroke="#000" stroke-width="0.180" marker-end="url(#ar)"/>
+<line x1="234.167" y1="78.000" x2="234.167" y2="100.000" stroke="#000" stroke-width="0.180"/>
+<line x1="369.833" y1="78.000" x2="369.833" y2="100.000" stroke="#000" stroke-width="0.180"/>
+<text x="302.000" y="102.120" font-family="Helvetica, Arial, sans-serif" font-size="2.40" fill="#000" text-anchor="middle" font-weight="normal">407 over cleats</text>
+<line x1="376.833" y1="77.000" x2="376.833" y2="53.667" stroke="#000" stroke-width="0.180"/>
+<line x1="376.833" y1="65.333" x2="376.833" y2="53.667" stroke="#000" stroke-width="0.180" marker-end="url(#ar)"/>
+<line x1="376.833" y1="65.333" x2="376.833" y2="77.000" stroke="#000" stroke-width="0.180" marker-end="url(#ar)"/>
+<text x="375.733" y="65.333" font-family="Helvetica, Arial, sans-serif" font-size="2.40" fill="#000" text-anchor="middle" font-weight="normal" transform="rotate(-90.00 375.733 65.333)">70 cavity Z</text>
+<line x1="383.833" y1="78.000" x2="383.833" y2="51.667" stroke="#000" stroke-width="0.180"/>
+<line x1="383.833" y1="64.833" x2="383.833" y2="51.667" stroke="#000" stroke-width="0.180" marker-end="url(#ar)"/>
+<line x1="383.833" y1="64.833" x2="383.833" y2="78.000" stroke="#000" stroke-width="0.180" marker-end="url(#ar)"/>
+<text x="382.733" y="64.833" font-family="Helvetica, Arial, sans-serif" font-size="2.40" fill="#000" text-anchor="middle" font-weight="normal" transform="rotate(-90.00 382.733 64.833)">79 overall</text>
+<text x="302.000" y="107.000" font-family="Helvetica, Arial, sans-serif" font-size="2.20" fill="#000" text-anchor="middle" font-weight="normal">septum is unbroken: one cable gland per half, so no coax crosses it. J1 and plug projected from X = 0.</text>
+<text x="273.000" y="121.000" font-family="Helvetica, Arial, sans-serif" font-size="4.20" fill="#000" text-anchor="middle" font-weight="bold">DETAIL B  —  stack, scale 1:1</text>
+<text x="273.000" y="125.600" font-family="Helvetica, Arial, sans-serif" font-size="2.40" fill="#000" text-anchor="middle" font-weight="normal">running Z from the ground face of the skid plate</text>
+<rect x="250.000" y="211.000" width="46.000" height="3.000" fill="url(#skid)" stroke="#000" stroke-width="0.350"/>
+<text x="248.000" y="213.400" font-family="Helvetica, Arial, sans-serif" font-size="2.35" fill="#000" text-anchor="end" font-weight="normal">3.0  skid plate, HDPE / UHMW-PE</text>
+<rect x="250.000" y="203.000" width="46.000" height="8.000" fill="#fff" stroke="#000" stroke-width="0.350"/>
+<text x="248.000" y="207.900" font-family="Helvetica, Arial, sans-serif" font-size="2.35" fill="#000" text-anchor="end" font-weight="normal">8.0  air gap, M3 nylon spacers</text>
+<rect x="250.000" y="201.400" width="46.000" height="1.600" fill="#2a6f3a" stroke="#000" stroke-width="0.350"/>
+<text x="248.000" y="203.100" font-family="Helvetica, Arial, sans-serif" font-size="2.35" fill="#000" text-anchor="end" font-weight="normal">1.6  element PCB, Cu to the ground</text>
+<rect x="250.000" y="195.050" width="46.000" height="6.350" fill="url(#absorb)" stroke="#000" stroke-width="0.350"/>
+<text x="248.000" y="199.125" font-family="Helvetica, Arial, sans-serif" font-size="2.35" fill="#000" text-anchor="end" font-weight="normal">6.35 absorber layer 1</text>
+<rect x="250.000" y="188.700" width="46.000" height="6.350" fill="url(#absorb)" stroke="#000" stroke-width="0.350"/>
+<text x="248.000" y="192.775" font-family="Helvetica, Arial, sans-serif" font-size="2.35" fill="#000" text-anchor="end" font-weight="normal">6.35 absorber layer 2</text>
+<rect x="250.000" y="141.000" width="46.000" height="47.700" fill="#fff" stroke="#000" stroke-width="0.350"/>
+<text x="248.000" y="165.750" font-family="Helvetica, Arial, sans-serif" font-size="2.35" fill="#000" text-anchor="end" font-weight="normal">47.7 air</text>
+<rect x="250.000" y="135.000" width="46.000" height="6.000" fill="url(#ply)" stroke="#000" stroke-width="0.350"/>
+<text x="248.000" y="138.900" font-family="Helvetica, Arial, sans-serif" font-size="2.35" fill="#000" text-anchor="end" font-weight="normal">6.0  plywood back panel</text>
+<line x1="250.000" y1="203.000" x2="296.000" y2="203.000" stroke="#b35" stroke-width="0.600"/>
+<rect x="264.000" y="203.000" width="6.000" height="8.000" fill="#ddd" stroke="#000" stroke-width="0.180"/>
+<text x="267.000" y="208.400" font-family="Helvetica, Arial, sans-serif" font-size="2.00" fill="#000" text-anchor="middle" font-weight="normal">M3 nylon</text>
+<rect x="268.825" y="191.400" width="8.350" height="10.000" fill="#bbb" stroke="#000" stroke-width="0.350"/>
+<rect x="268.500" y="176.400" width="9.000" height="15.000" fill="none" stroke="#000" stroke-width="0.180" stroke-dasharray="1.5,1"/>
+<rect x="264.000" y="188.700" width="18.000" height="12.700" fill="#fff" stroke="#000" stroke-width="0.180" stroke-dasharray="1,1"/>
+<text x="273.000" y="174.900" font-family="Helvetica, Arial, sans-serif" font-size="2.00" fill="#000" text-anchor="middle" font-weight="normal">mated plug</text>
+<text x="309.000" y="150.000" font-family="Helvetica, Arial, sans-serif" font-size="2.20" fill="#000" text-anchor="start" font-weight="normal">J1 vertical SMA jack at board (140, 12),</text>
+<text x="309.000" y="153.400" font-family="Helvetica, Arial, sans-serif" font-size="2.20" fill="#000" text-anchor="start" font-weight="normal">fitted from the BACK so the body points +Z.</text>
+<text x="309.000" y="156.800" font-family="Helvetica, Arial, sans-serif" font-size="2.20" fill="#000" text-anchor="start" font-weight="normal">dia 18 relief through both absorber layers,</text>
+<text x="309.000" y="160.200" font-family="Helvetica, Arial, sans-serif" font-size="2.20" fill="#000" text-anchor="start" font-weight="normal">sized for the plug coupling nut.</text>
+<text x="309.000" y="163.600" font-family="Helvetica, Arial, sans-serif" font-size="2.20" fill="#000" text-anchor="start" font-weight="normal">Nut finishes 2.7 below the absorber face,</text>
+<text x="309.000" y="167.000" font-family="Helvetica, Arial, sans-serif" font-size="2.20" fill="#000" text-anchor="start" font-weight="normal">so it can be reached to mate after bonding.</text>
+<line x1="299.000" y1="176.400" x2="299.000" y2="141.000" stroke="#000" stroke-width="0.180" marker-end="url(#ar)"/>
+<text x="253.000" y="159.600" font-family="Helvetica, Arial, sans-serif" font-size="2.30" fill="#000" text-anchor="start" font-weight="normal">35.4 clear above the plug</text>
+<line x1="296.000" y1="214.000" x2="305.000" y2="214.000" stroke="#000" stroke-width="0.180"/>
+<line x1="305.000" y1="214.000" x2="308.000" y2="214.000" stroke="#000" stroke-width="0.180"/>
+<text x="309.000" y="214.850" font-family="Helvetica, Arial, sans-serif" font-size="2.30" fill="#000" text-anchor="start" font-weight="normal">Z = 0.00</text>
+<line x1="296.000" y1="211.000" x2="305.000" y2="211.000" stroke="#000" stroke-width="0.180"/>
+<line x1="305.000" y1="211.000" x2="308.000" y2="210.800" stroke="#000" stroke-width="0.180"/>
+<text x="309.000" y="211.650" font-family="Helvetica, Arial, sans-serif" font-size="2.30" fill="#000" text-anchor="start" font-weight="normal">Z = 3.00</text>
+<line x1="296.000" y1="203.000" x2="305.000" y2="203.000" stroke="#000" stroke-width="0.180"/>
+<line x1="305.000" y1="203.000" x2="308.000" y2="203.000" stroke="#000" stroke-width="0.180"/>
+<text x="309.000" y="203.850" font-family="Helvetica, Arial, sans-serif" font-size="2.30" fill="#000" text-anchor="start" font-weight="normal">Z = 11.00</text>
+<line x1="296.000" y1="201.400" x2="305.000" y2="201.400" stroke="#000" stroke-width="0.180"/>
+<line x1="305.000" y1="201.400" x2="308.000" y2="199.800" stroke="#000" stroke-width="0.180"/>
+<text x="309.000" y="200.650" font-family="Helvetica, Arial, sans-serif" font-size="2.30" fill="#000" text-anchor="start" font-weight="normal">Z = 12.60</text>
+<line x1="296.000" y1="195.050" x2="305.000" y2="195.050" stroke="#000" stroke-width="0.180"/>
+<line x1="305.000" y1="195.050" x2="308.000" y2="195.050" stroke="#000" stroke-width="0.180"/>
+<text x="309.000" y="195.900" font-family="Helvetica, Arial, sans-serif" font-size="2.30" fill="#000" text-anchor="start" font-weight="normal">Z = 18.95</text>
+<line x1="296.000" y1="188.700" x2="305.000" y2="188.700" stroke="#000" stroke-width="0.180"/>
+<line x1="305.000" y1="188.700" x2="308.000" y2="188.700" stroke="#000" stroke-width="0.180"/>
+<text x="309.000" y="189.550" font-family="Helvetica, Arial, sans-serif" font-size="2.30" fill="#000" text-anchor="start" font-weight="normal">Z = 25.30</text>
+<line x1="296.000" y1="191.400" x2="305.000" y2="191.400" stroke="#000" stroke-width="0.180"/>
+<line x1="305.000" y1="191.400" x2="308.000" y2="185.500" stroke="#000" stroke-width="0.180"/>
+<text x="309.000" y="186.350" font-family="Helvetica, Arial, sans-serif" font-size="2.30" fill="#000" text-anchor="start" font-weight="normal">Z = 22.60</text>
+<line x1="296.000" y1="176.400" x2="305.000" y2="176.400" stroke="#000" stroke-width="0.180"/>
+<line x1="305.000" y1="176.400" x2="308.000" y2="176.400" stroke="#000" stroke-width="0.180"/>
+<text x="309.000" y="177.250" font-family="Helvetica, Arial, sans-serif" font-size="2.30" fill="#000" text-anchor="start" font-weight="normal">Z = 37.60</text>
+<line x1="296.000" y1="141.000" x2="305.000" y2="141.000" stroke="#000" stroke-width="0.180"/>
+<line x1="305.000" y1="141.000" x2="308.000" y2="141.000" stroke="#000" stroke-width="0.180"/>
+<text x="309.000" y="141.850" font-family="Helvetica, Arial, sans-serif" font-size="2.30" fill="#000" text-anchor="start" font-weight="normal">Z = 73.00</text>
+<line x1="296.000" y1="135.000" x2="305.000" y2="135.000" stroke="#000" stroke-width="0.180"/>
+<line x1="305.000" y1="135.000" x2="308.000" y2="135.000" stroke="#000" stroke-width="0.180"/>
+<text x="309.000" y="135.850" font-family="Helvetica, Arial, sans-serif" font-size="2.30" fill="#000" text-anchor="start" font-weight="normal">Z = 79.00</text>
+<line x1="299.000" y1="135.000" x2="299.000" y2="214.000" stroke="#000" stroke-width="0.180" marker-end="url(#ar)"/>
+<text x="248.000" y="132.000" font-family="Helvetica, Arial, sans-serif" font-size="2.20" fill="#000" text-anchor="end" font-weight="normal">ground face at Z = 0</text>
+<text x="16.000" y="220.000" font-family="Helvetica, Arial, sans-serif" font-size="3.00" fill="#000" text-anchor="start" font-weight="bold">NOTES</text>
+<text x="16.000" y="224.600" font-family="Helvetica, Arial, sans-serif" font-size="2.25" fill="#000" text-anchor="start" font-weight="normal">1  All dimensions in millimetres. Do not scale from the drawing; it is generated by cad/gen_cavity.py.</text>
+<text x="16.000" y="227.950" font-family="Helvetica, Arial, sans-serif" font-size="2.25" fill="#000" text-anchor="start" font-weight="normal">2  Cavity 300 (X) x 355 (Y) x 70 (Z) clear, from 6 mm birch plywood, fully lined inside with overlapping</text>
+<text x="16.000" y="231.300" font-family="Helvetica, Arial, sans-serif" font-size="2.25" fill="#000" text-anchor="start" font-weight="normal">   self-adhesive aluminium foil tape. Overlap every seam by at least 20 mm; the overlap is the RF bond.</text>
+<text x="16.000" y="234.650" font-family="Helvetica, Arial, sans-serif" font-size="2.25" fill="#000" text-anchor="start" font-weight="normal">3  Septum is 1.0 mm aluminium at Y = 0, full X and Z, unbroken, bonded to the lining on all three buried</text>
+<text x="16.000" y="238.000" font-family="Helvetica, Arial, sans-serif" font-size="2.25" fill="#000" text-anchor="start" font-weight="normal">   edges. It sits in the 15 mm channel between the boards: 7.0 to each board edge, 9.6 to the nearest copper.</text>
+<text x="16.000" y="241.350" font-family="Helvetica, Arial, sans-serif" font-size="2.25" fill="#000" text-anchor="start" font-weight="normal">4  Element boards are 280 x 160 as fabricated (element.kicad_pcb). Nothing overhangs the outline.</text>
+<text x="16.000" y="244.700" font-family="Helvetica, Arial, sans-serif" font-size="2.25" fill="#000" text-anchor="start" font-weight="normal">5  J1 is a vertical SMA jack at board (140, 12), FITTED FROM THE BACK (B.Cu) so the body points +Z into the</text>
+<text x="16.000" y="248.050" font-family="Helvetica, Arial, sans-serif" font-size="2.25" fill="#000" text-anchor="start" font-weight="normal">   cavity. Fitted from the ground side it fouls the skid plate. Jack 10 tall, mated plug 15 more; 35.4 clear</text>
+<text x="16.000" y="251.400" font-family="Helvetica, Arial, sans-serif" font-size="2.25" fill="#000" text-anchor="start" font-weight="normal">   to the back panel, so a right-angle plug is optional, not required.</text>
+<text x="16.000" y="254.750" font-family="Helvetica, Arial, sans-serif" font-size="2.25" fill="#000" text-anchor="start" font-weight="normal">6  Tx and Rx are the same board. The Rx is fitted rotated 180 deg about Z so both J1 sit outboard. The</text>
+<text x="16.000" y="258.100" font-family="Helvetica, Arial, sans-serif" font-size="2.25" fill="#000" text-anchor="start" font-weight="normal">   dipole axis is unchanged by that rotation, so the two elements stay co-polarised. Do not "correct" it.</text>
+<text x="16.000" y="261.450" font-family="Helvetica, Arial, sans-serif" font-size="2.25" fill="#000" text-anchor="start" font-weight="normal">7  One M20 gland per cavity half. No coax crosses the septum; the septum has no holes in it.</text>
+<text x="16.000" y="264.800" font-family="Helvetica, Arial, sans-serif" font-size="2.25" fill="#000" text-anchor="start" font-weight="normal">8  Absorber is 2 x 6.35 mm Eccosorb LS-26 on the back of each element, 280 x 160, with a dia 18 clearance</text>
+<text x="16.000" y="268.150" font-family="Helvetica, Arial, sans-serif" font-size="2.25" fill="#000" text-anchor="start" font-weight="normal">   hole through both layers over J1. The hole is sized for the plug coupling nut, not the jack body.</text>
+<text x="16.000" y="271.500" font-family="Helvetica, Arial, sans-serif" font-size="2.25" fill="#000" text-anchor="start" font-weight="normal">9  Nylon M3 hardware only inside the cavity. No steel fastener within 150 mm of either element.</text>
+<text x="16.000" y="274.850" font-family="Helvetica, Arial, sans-serif" font-size="2.25" fill="#000" text-anchor="start" font-weight="normal">10 Skid plate is 3 mm HDPE; outer face is the ground-contact wear face. Countersink all skid screws flush.</text>
+<text x="16.000" y="278.200" font-family="Helvetica, Arial, sans-serif" font-size="2.25" fill="#000" text-anchor="start" font-weight="normal">   The septum bears on its inner face at Y = 0 and stiffens it; cut the septum height to +/-0.3.</text>
+<rect x="255.000" y="238.000" width="150.000" height="49.000" fill="none" stroke="#000" stroke-width="0.500"/>
+<line x1="255.000" y1="247.000" x2="405.000" y2="247.000" stroke="#000" stroke-width="0.180"/>
+<line x1="255.000" y1="256.000" x2="405.000" y2="256.000" stroke="#000" stroke-width="0.180"/>
+<line x1="255.000" y1="265.000" x2="405.000" y2="265.000" stroke="#000" stroke-width="0.180"/>
+<line x1="255.000" y1="274.000" x2="405.000" y2="274.000" stroke="#000" stroke-width="0.180"/>
+<line x1="307.000" y1="247.000" x2="307.000" y2="287.000" stroke="#000" stroke-width="0.180"/>
+<line x1="355.000" y1="247.000" x2="355.000" y2="287.000" stroke="#000" stroke-width="0.180"/>
+<text x="258.000" y="244.500" font-family="Helvetica, Arial, sans-serif" font-size="4.20" fill="#000" text-anchor="start" font-weight="bold">GPR-1  ANTENNA POD U500  —  CAVITY ASSEMBLY</text>
+<text x="258.000" y="250.100" font-family="Helvetica, Arial, sans-serif" font-size="2.00" fill="#666" text-anchor="start" font-weight="normal">DRAWING</text>
+<text x="258.000" y="253.500" font-family="Helvetica, Arial, sans-serif" font-size="2.60" fill="#000" text-anchor="start" font-weight="normal">GPR-1-U500-MECH-001</text>
+<text x="310.000" y="250.100" font-family="Helvetica, Arial, sans-serif" font-size="2.00" fill="#666" text-anchor="start" font-weight="normal">DATE</text>
+<text x="310.000" y="253.500" font-family="Helvetica, Arial, sans-serif" font-size="2.60" fill="#000" text-anchor="start" font-weight="normal">2026-09-19</text>
+<text x="358.000" y="250.100" font-family="Helvetica, Arial, sans-serif" font-size="2.00" fill="#666" text-anchor="start" font-weight="normal">UNITS</text>
+<text x="358.000" y="253.500" font-family="Helvetica, Arial, sans-serif" font-size="2.60" fill="#000" text-anchor="start" font-weight="normal">mm</text>
+<text x="258.000" y="259.100" font-family="Helvetica, Arial, sans-serif" font-size="2.00" fill="#666" text-anchor="start" font-weight="normal">SCALE</text>
+<text x="258.000" y="262.500" font-family="Helvetica, Arial, sans-serif" font-size="2.60" fill="#000" text-anchor="start" font-weight="normal">as noted: plan 1:3, section 1:2.5, detail 1:1</text>
+<text x="258.000" y="268.100" font-family="Helvetica, Arial, sans-serif" font-size="2.00" fill="#666" text-anchor="start" font-weight="normal">SHEET SIZE</text>
+<text x="258.000" y="271.500" font-family="Helvetica, Arial, sans-serif" font-size="2.60" fill="#000" text-anchor="start" font-weight="normal">A3 (420 x 297) — print at 100 %, no fit-to-page</text>
+<text x="258.000" y="277.100" font-family="Helvetica, Arial, sans-serif" font-size="2.00" fill="#666" text-anchor="start" font-weight="normal">PROJECTION</text>
+<text x="258.000" y="280.500" font-family="Helvetica, Arial, sans-serif" font-size="2.60" fill="#000" text-anchor="start" font-weight="normal">first angle</text>
+<text x="310.000" y="277.100" font-family="Helvetica, Arial, sans-serif" font-size="2.00" fill="#666" text-anchor="start" font-weight="normal">TOLERANCE</text>
+<text x="310.000" y="280.500" font-family="Helvetica, Arial, sans-serif" font-size="2.60" fill="#000" text-anchor="start" font-weight="normal">+/-0.5 wood, +/-0.2 machined</text>
+<text x="358.000" y="259.100" font-family="Helvetica, Arial, sans-serif" font-size="2.00" fill="#666" text-anchor="start" font-weight="normal">REV</text>
+<text x="358.000" y="262.500" font-family="Helvetica, Arial, sans-serif" font-size="2.60" fill="#000" text-anchor="start" font-weight="normal">A  first issue</text>
+<text x="358.000" y="268.100" font-family="Helvetica, Arial, sans-serif" font-size="2.00" fill="#666" text-anchor="start" font-weight="normal">SOURCE</text>
+<text x="358.000" y="271.500" font-family="Helvetica, Arial, sans-serif" font-size="2.60" fill="#000" text-anchor="start" font-weight="normal">cad/gen_cavity.py</text>
+</svg>
